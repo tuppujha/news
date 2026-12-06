@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T20:38:03.237395+00:00",
+  "last_updated": "2026-12-06T02:24:12.967901+00:00",
   "article_count": 500,
   "sources_checked": 3,
   "articles": [
@@ -58,6 +58,22 @@
         "General Legal News"
       ],
       "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "fef2c187c1db6d11b914",
+      "title": "Allahabad High Court Quashes Rs. 20.93 Lakh GST Demand and Penalty; Allows Writ Petition and Directs Refund - TaxCorp AI",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-05T14:52:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOG5GU0FESXNrak84akZHSGNqSFQ5TVRzYWRIUWZyUTk4WklpZ2FGVnZFLTl4dU9aSk4yaHhtWkc4NDdQV1FYNHZyT3BYRFhXX21PMm9ud0hwZGtQdFJLT1VzWEFjNnZCWGFoRHdQYjluT0Q4OGU4V2gtWFpWX0I1TmZJSUk1ZDNUNjlyMnVYSi1zc1A0d3pBNC1wRVpGNHlMTmpRMzA5RmtRQQ?oc=5",
+      "image": "",
+      "description": "Allahabad High Court Quashes Rs. 20.93 Lakh GST Demand and Penalty; Allows Writ Petition and Directs Refund &nbsp;&nbsp; TaxCorp AI",
+      "categories": [
+        "GST",
+        "Constitutional Law",
+        "High Courts"
+      ],
+      "importance_score": 42,
       "priority": "General"
     },
     {
@@ -1060,6 +1076,21 @@
       "priority": "General"
     },
     {
+      "id": "a53e2536047b7978dd3b",
+      "title": "GST Refund Barred by Three-Day Delay: GSTAT Lucknow Dismisses Torrent Gas Limited's Appeal - TaxCorp AI",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-04T14:49:06+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOU42TVZtMjN1Umg2Y1JQS25SckdEbVR6SUlueG1ENTYwRVZuckVpSEVxRUw2X1NvQ1ppT21MQjJvLW5FQ0hONHF3THVEQ3hKOU5xMkVlU0dqdDg2VTlBc0lCREE0a1ZmNXBKZmpCLUhXN2VoWEZHY3VBQXRsX0pGX1gyV1VwM3lvNG4yRFJJM2pWb0RxN1BSNmdNSVcxNVdCZnFQTw?oc=5",
+      "image": "",
+      "description": "GST Refund Barred by Three-Day Delay: GSTAT Lucknow Dismisses Torrent Gas Limited's Appeal &nbsp;&nbsp; TaxCorp AI",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
       "id": "54bb62392a22d98c85fc",
       "title": "Labour Court Can't Examine Validity Of Disciplinary Termination When Reference Confined To Legality Of Retrenchment: Tripura High Court",
       "source": "LiveLaw",
@@ -1688,6 +1719,21 @@
       ],
       "importance_score": 45,
       "priority": "Relevant"
+    },
+    {
+      "id": "6aad61d032ec2dc94f64",
+      "title": "GSTAT on Section 129 GST Penalty: No Detention or Penalty Without Proven Intent to Evade Tax - TaxCorp AI",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-04T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmpCNnVGTjR3UHIyN25rMzhSenhVNHdtQVpwUEtyem81WlZQVTV3SHJ5VmdKNEtEaW1SVnNKamc5bnlfRDhUQTN0RHRWSDBqd09vZUxXZkFzMU5DNURkc3h2SXZDdElJR0Z3Mmw0eXphNVRaRjliTmxMcVZfMVVWMHNuMnNUeFR6RWlPQVdYYVNfRWRfckN0Uy02YzVydUg5YzV5NWNqZm5EZThM?oc=5",
+      "image": "",
+      "description": "GSTAT on Section 129 GST Penalty: No Detention or Penalty Without Proven Intent to Evade Tax &nbsp;&nbsp; TaxCorp AI",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
     },
     {
       "id": "b155ebc44c4922a582a7",
@@ -3378,20 +3424,6 @@
         "High Courts"
       ],
       "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "acb53b200ea252eacc25",
-      "title": "GST Council removes arrest powers of tax officers, eases compliance rules for businesses - DD News",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-03T06:53:09+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmpWeFJzWUNfS1Ryb1J3TE1CaEYzQkNVc1B3TXZvTXhQTXBOT1FFd3hGMHYtbFdQWTFqRFlrUnM4SzIwYms4TUFHOFZ3YTZNeWg3STFUU09rSllDeThXS2FuMXNrUkJJaUFMTm5CS251dkVXNmNFQ0R0SHlqcC1VQVZ1X3dJdmhjbS14U2RoR25VSEJ5Y3pKQkNubFh4U0h2eVNITGJsNjk0OEl6YlhLaDU3TQ?oc=5",
-      "image": "",
-      "description": "GST Council removes arrest powers of tax officers, eases compliance rules for businesses &nbsp;&nbsp; DD News",
-      "categories": [
-        "GST"
-      ],
-      "importance_score": 30,
       "priority": "General"
     },
     {
@@ -7127,36 +7159,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3BtT0dIQ0lUWUJaOTNyUS1tbzMtQ1BpY0NZR0ZkYm5pc1VFNWtpYmkwWW9iWlJTa3l4eEo4SExBYmhpOTA0QlpZaFYyb3BzdUxtV1B2ODlJMmJ0ZnBEMWJGcXFtWmo2dzlsdVhWcGgyNXY5aXdZandKMi1QeGZ3azhISjBpQkxqVl90ZWJ5TDBvd2ljUzVxcE04aWJkMERoOFZOZQ?oc=5",
       "image": "",
       "description": "Allahabad High Court Invalidates GST Penalties Levied Exclusively on the Pretext of Goods Misclassification &nbsp;&nbsp; TaxCorp AI",
-      "categories": [
-        "GST",
-        "High Courts"
-      ],
-      "importance_score": 42,
-      "priority": "General"
-    },
-    {
-      "id": "e946839cfaf5aa8cbceb",
-      "title": "GSTAT Kolkata: Transitional Credit Under TRAN-1 and TRAN-2 Cannot Be Allowed Without Prior Documentary Verification - TaxCorp AI",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-11-30T13:01:29+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNci1TWk1McEJ3cWh0ZVJZY1p1eWxtRVhaZmx5UVlROG11VHNHM1BZdnAwTDNJalV0c2xFVjNSb0JmOGdQekUtajdpMDJzNk5EUHpuM0hFeVpoWVQzZEVuS1JRUk5lS1dhYXBqZ2N2ZFhzc00ybmhqTmlUZHZ1dmdMeVB2WG5TRHR5QUhENGFfaGVEZmJxZW1aak1lVHZMbW1pUXdIWEZHTVo?oc=5",
-      "image": "",
-      "description": "GSTAT Kolkata: Transitional Credit Under TRAN-1 and TRAN-2 Cannot Be Allowed Without Prior Documentary Verification &nbsp;&nbsp; TaxCorp AI",
-      "categories": [
-        "GST",
-        "Tribunals"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "2aa121a49ade781c7ddf",
-      "title": "GST Adjudication Order Set Aside Where Personal Hearing Preceded Extended Reply Deadline: Karnataka High Court - TaxCorp AI",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-11-30T13:01:24+00:00",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNkpRelFKZVdHZi04d21kM1NIR3VlTXozclB4YndwalpSQkFIVjdBcU5zVGhyVW9XRkVXd1lPN2V1VlRWQWlhbVNiblMxa21US2tKaWttazR1blFneU94TzlnTll1ZHZnQTg3ejFzSHFqWXRRM09KTE04UGk4d21MeFdjT19udFlzdGxrN25SUmFOMFJOM2RYNTZ0Wll1T2xMd2F4V3JFdy1zWjNsTnc?oc=5",
-      "image": "",
-      "description": "GST Adjudication Order Set Aside Where Personal Hearing Preceded Extended Reply Deadline: Karnataka High Court &nbsp;&nbsp; TaxCorp AI",
       "categories": [
         "GST",
         "High Courts"
