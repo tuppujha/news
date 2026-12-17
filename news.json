@@ -1,9 +1,257 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T18:02:50.044476+00:00",
+  "last_updated": "2026-12-17T00:15:30.654697+00:00",
   "article_count": 500,
   "sources_checked": 3,
   "articles": [
+    {
+      "id": "ecb81ac5a759bee8a2fa",
+      "title": "Supreme Court Daily Round-Up : December 16, 2026",
+      "source": "LiveLaw",
+      "published": "2026-12-16T18:25:33+00:00",
+      "url": "https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-16-2026-562893",
+      "image": "https://www.livelaw.in/h-upload/2026/12/16/717814-750x450641259-dec-16.webp",
+      "description": "",
+      "categories": [
+        "Supreme Court"
+      ],
+      "importance_score": 45,
+      "priority": "Relevant"
+    },
+    {
+      "id": "300a6a08820660700b6d",
+      "title": "GST TCS Refund Cannot Be Denied Merely Due to Disputed ITC or Tax Mismatches: GSTAT Raipur - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-16T18:21:59+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVm0yTE9TOXhiNDJJTGNpdEQ4WGJ6Vk1FdlZidnRmN083enpkUHJHaVBfbHhzTzQzWkF6S2tNZ0FNQk1RY0RuX1lGZjF4NWw5djRGdExHTXpmX2dxOXJ3cUFSai1HNW9VN2dDNHYwczZubDRUY0dMb0Fsa1FaQTNCTGZCeWtPbHhUU3MtYi10X2hKSUh0ZjRBME9yZndERG9EQVQ2VklHdkVEd1FlZHg1bFNTblVYanQ2TG5r?oc=5",
+      "image": "",
+      "description": "GST TCS Refund Cannot Be Denied Merely Due to Disputed ITC or Tax Mismatches: GSTAT Raipur &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "769e2c2f226084d1908f",
+      "title": "LiveLaw Daily | Umar Khalid | Abhishek Banerjee | Sukesh Chandrashekhar | Saurav Das & More",
+      "source": "LiveLaw",
+      "published": "2026-12-16T18:20:57+00:00",
+      "url": "https://www.livelaw.in/podcast/saurav-das-cockroach-janta-party-cjp-cm-vijay-news-cji-netflix-delhi-sir-umar-khalid-sharjeel-imam-india-upsc-judiciary-clat-562908",
+      "image": "https://www.livelaw.in/h-upload/videothumb/yt_LuX3-RZxw9w.jpg",
+      "description": "",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "f765ab5870fc76337c9b",
+      "title": "Consolidated GST Notice Covering Multiple Assessment Years Legally Unsustainable: Kerala HC - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-16T18:18:18+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUE5pamVnci1GQWwtUnFwd2pnbHVRaWFKOUplSGJFdUpNSWF6emlKOEltYXRzajQ2ZVpzeEFLTUQ0bXVqaVN6MHA1VjgxQV93aUoyVEpZakNfeWxnWFYwSXJhX2NHZmx0ZFFDMHJBdWRvWmxDYXZINTJFWVdNRmZscmpyVk03YkxwWURaYzNQSFdMS3dmdVp5c0c2TWRTN3JHdmdLb05xekhTWEpsNXRPYmtSbEdpM05ZUmdEcHB3bFdwZkRKQUtyd0xnQXNpbl9CYmc?oc=5",
+      "image": "",
+      "description": "Consolidated GST Notice Covering Multiple Assessment Years Legally Unsustainable: Kerala HC &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "4f6d504df525745fec3a",
+      "title": "GST ITC Cannot Be Established Merely Through Invoices and Bank Payments: GSTAT Agra - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-16T18:17:22+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPckVDQTVTcG54Y0JjVkoxV0xQbWxvZUFVSklheC1IbDlGMWJSTGJiendhdVpCcWNZSGMyck9hOGVFME9yQ01uV19zWm9UZFkwd2NfdWxQd0hqY0txNFVyMk9PbHBKc1M0c1lGZFNUTUdiS0hMUkZBVG1sZk4xUmdMdFRiTlM1MS1wOXU0bVp3RElyb3QxdnlTUkF6R0lTcnVCU1ZQV05pOVlLUQ?oc=5",
+      "image": "",
+      "description": "GST ITC Cannot Be Established Merely Through Invoices and Bank Payments: GSTAT Agra &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "cfbd2cc90da5bbeb7a82",
+      "title": "GST Refund Cannot Exceed Amount Claimed in Form GST RFD-10A in Present Case: GSTAT Jalandhar - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-16T18:16:30+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUWNHOUw0SU5CdFpaMjZFZUJWbi1GZEdyN3B3dDU0SGlQZFplbHcyTlpWSEw2WEQ3Sm9HTnUtUDhjMXhkMllJSVRoN0lzTXZxVTZpbzNRcjdwbU9lRE1ma0s2Z2JJVlVBRVFGcmozdEMtOFBhVUpyYS1OR1dHb1gwal9NV2JCa3d3elUyeWdCN19pU0tBR0FDSXZIN2R4bWZpN3dKNGNzSzJXOVJFeUFycmpRSjFySVRFRUZ3dmJlemZmN2pZSllCUXEwRQ?oc=5",
+      "image": "",
+      "description": "GST Refund Cannot Exceed Amount Claimed in Form GST RFD-10A in Present Case: GSTAT Jalandhar &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "26d322d7074017e6c88a",
+      "title": "GST Refund on Inverted Duty Structure Cannot Be Denied for Metro Works Contracts: Karnataka HC - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-16T18:16:14+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb1NYdVZjbF8wdE5mbnh6UHk5TURsUEk3eU1pTms3VmFyU3VDWERMM3hLTVc3TnZ2M3hvR2hWa2IzLVA0R19vc2RQY3gyaTFHd1Y5QWs4a21mUHpJRWllM2FHMWNseFpNQWVFTUhPT1dNLVUxY29JTmxzQTNMai1wZTYwVjBOcDh1OF9VcWt3NkNIaGFmRGZxU09xc0F3d1prSFBwU3BNTW1lSzdkVVg2YU5sYlpQdjJxWlNBT2xscHRpNHBVT3l3WQ?oc=5",
+      "image": "",
+      "description": "GST Refund on Inverted Duty Structure Cannot Be Denied for Metro Works Contracts: Karnataka HC &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "fe3a034f26b67277d5f0",
+      "title": "LiveLaw High Courts Daily Highlights: December 16, 2026",
+      "source": "LiveLaw",
+      "published": "2026-12-16T18:16:02+00:00",
+      "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-16-2026-562906",
+      "image": "https://www.livelaw.in/h-upload/2026/11/14/711522-high-court-daily-highlights-new.webp",
+      "description": "",
+      "categories": [
+        "High Courts"
+      ],
+      "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "001c26c36f2309c81f41",
+      "title": "GST Waiver Order Under Section 128A Cannot Be Declared Void Beyond Rule 164: Madras HC - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-16T18:15:34+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS1hjbHZKVEJiS2NITS1PdmlkU0RGM19BVTdPei1OUnE3ekRUMnpNaWdNb0txZDAtbUowM2lfOVBjMXJsVGVfMG5GRGliYzJ3Ml8wc2VZOS1nTDd1RmpURGF6U210X1NRcWtFVUFCNG1vVWNucEFQZ3ZoNmQydzN0MjR5N1NCWmxEYkpTX1EybWEwMmtka3plcEd5bjVlZERXQVA1Zkt5OE9BeVRzMVRYM3BRN3pUQQ?oc=5",
+      "image": "",
+      "description": "GST Waiver Order Under Section 128A Cannot Be Declared Void Beyond Rule 164: Madras HC &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "2fc813062659119ce319",
+      "title": "Prior Recovery From Supplier Not Mandatory Before ITC Denial: GSTAT Pune - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-16T18:15:10+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0ZabnhTY3RMeUNmR182NVRpNV9jQ2FuU0l5dFozSU5CZ2FVNVpwNmg3a2s0TVk4RmdldlFvVWlybUlRV3lycy1aOUpGcWRMZE1VdlhxMVdzZi1CNHN3MFVES0tia2dIa0pvcGU1cGVnNlVkVmtXQ1BzWlV0dmVMRTk3d1hQUHhvY3h4djd5WERkZE5wSGNRT2NIVEN3YmVRUmFiN2pPYlo?oc=5",
+      "image": "",
+      "description": "Prior Recovery From Supplier Not Mandatory Before ITC Denial: GSTAT Pune &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "a6d175362c5a91a611e1",
+      "title": "Allahabad HC Grants Interim Stay on GST Payment in Mining Royalty Dispute - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-16T18:12:05+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcHQ5cjJKc0puVHhXMjc1NzBrODZNZVRkYUxjeFFFNmpHWHBacnd4THNOQlkyZHBDQUt0d1lMWjU4Wld2OXpfM0VRd1JFQmJfV084ZVg1cFNCODF4NEVRZFlYV09oUjJ2LWJVTUs5dUJRcWk1a0tJUGdxN0owa3Y5SGNDNU92TGhPR3FISUlnN05zRFFER3A1OU1rUEJadGR2cHdDZF8tNlcxME1RN1VfclJPRQ?oc=5",
+      "image": "",
+      "description": "Allahabad HC Grants Interim Stay on GST Payment in Mining Royalty Dispute &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Environmental & Mining"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "40f08ed76e4c399ec6ec",
+      "title": "GST ITC Denied on Invoices Without Recipient GSTIN and Buyer Debit Notes: GSTAT Agra - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-16T18:04:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObFFldDFTdTVKaFlTZzlRNGhkQkhUNlJEUzhERW9rNVhUVV8xcHRUUGdINjJ3SllBODF1ejF4VW5GS3ZtOVZuVjQ0Z3p3UC16VTQ2LVZPb2dKQndkNVNCN0RScWYwdjgyNXpPX25jQkYwaUlEUl9zejFFX0VJejFiQzRpcGhMa2ZNYVBUUDZjM1BBR2otM3pkcWNrbXUwVHdXeDNlUE1KNW1oWHRnekxFb3dHVUt6ZkplU0FWZnRYRQ?oc=5",
+      "image": "",
+      "description": "GST ITC Denied on Invoices Without Recipient GSTIN and Buyer Debit Notes: GSTAT Agra &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "22f7d142d18c9e141755",
+      "title": "CIF Ocean Freight Interest Refund Cannot Be Denied for Principal IGST Credit: GSTAT Raipur - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-16T18:02:08+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHhVM1pYeUpDM0o4NGlhUDAzVzlNRWVHVUlRNjhmZnBKWFFrZG5nQnF5bkZwYmM5QmduRlZLOUVxSHQ5ZXVIUHJJa0tvdjBYMWVrd3B4cUlid2NETHhmWFA0MmdoRW9Od0RDbVhzLW1lRmV2SGtFcllad25SWjYyTFNJbDZJcEc0cnlSdTVQc2ctS016T1ZiOF9KbFJpWUtvSVloZHMyT0R1aGIyTEhBTFdBYWcwMlJuZFgzdC1KYkRDc1NjdnFv?oc=5",
+      "image": "",
+      "description": "CIF Ocean Freight Interest Refund Cannot Be Denied for Principal IGST Credit: GSTAT Raipur &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "0e61063212b3613e1a97",
+      "title": "Delhi HC Allows GST Appeal Amid Pending Limitation Dispute Before SC - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-16T17:59:39+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQldIS3ZRUHdWMUVsQWJPeDB3ajdINHMyZTF3ZWRoZUlUOUlFYTZyX1ZyeGVYVVMxZjBCa0RlNWF2dHAtRWFkbl9zNHUxTmU0cG9xOHhYeVRNU2FucklTLWh6VFNaQnNsYzNUbXRBVEVlY0pza0JoalU1Q0t5ODllQjdNSlFHdTFwcG56Z2g2Q2I1SEVGTlNLc1lOdw?oc=5",
+      "image": "",
+      "description": "Delhi HC Allows GST Appeal Amid Pending Limitation Dispute Before SC &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "f0622fdf24548b283932",
+      "title": "No GST Interest on Wrongly Availed but Unutilised ITC: GSTAT Raipur - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-16T17:58:35+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUljS1Jtd1c3SWJjWUk4ektrV0p2bXNCYkZlbEM5YXo5T29FcVNxUEoyTmVxU2pubHRqU3pUZzNETlk2ZElRdDA4bjVWZEhWLUhaVXpUZF9SbnFtQll0MTAtX3JUemlUWlNFbUl6d3kyNU1sTWtER0UzbjBzMGR3Vm9ENl9SQjd3T3RjRkxBTEZhLURRQU5lVEFVaDd4MkJScUg1R0MwYS0?oc=5",
+      "image": "",
+      "description": "No GST Interest on Wrongly Availed but Unutilised ITC: GSTAT Raipur &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "e44b006a7182d816e51d",
+      "title": "Higher Historical Refund Calculation Cannot Justify Entire GST Refund Recovery: GSTAT Raipur - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-16T17:57:29+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOGNueWdUb0hNQjhfXzUyNnE5amI2eFZNZC1NbXdrWnlRQkhTYzZJclRsS0hjcUZtU3lpd3RjYkRpbjlVZ0pId08wRTE3bWppX3BJSGczQXdUOWF3WkxZYVlDRkFZekNCMjN0Z0gyZzlhM3VaYkExcy1WbG9QT3VGNzAzUEtIVXVtWVkyTENyc3FrQmtiUEkxYmhIQk95Q0RmTHVOX3dwUk5sYUVvU1FwemlKNmpCSXBDaks5cGJiQmw5bi1JYnZheWNLYnBFRXZTdmhN?oc=5",
+      "image": "",
+      "description": "Higher Historical Refund Calculation Cannot Justify Entire GST Refund Recovery: GSTAT Raipur &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "c9bee6cb675e1ae89cec",
+      "title": "CA Certificate Not Mandatory for Inverted Duty ITC Refund: GSTAT Raipur - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-16T17:45:35+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTkg5ZU9NSEU3Uk44dC1YMzc4ZWJWM1lBRjBSWUN6bVpmeXlqbjdSYTI0TXNzclJXUTNGVkR3b29wVjliUXdFZG5YcF9yOXlvSm9DYmxvdUVvTHd2Z3lQWTR5al9IU2hjdC1yb0E5MW9tX2JjMlJLUDdiYTF0WFRKYTFXWlZuWVlDUDFUOG5RaWJaOEJCZHRQUnlJbnFPcm9pSzJ1SllBcFg2Rl9xSm1nX0xB?oc=5",
+      "image": "",
+      "description": "CA Certificate Not Mandatory for Inverted Duty ITC Refund: GSTAT Raipur &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
     {
       "id": "253d87b9401e63b02e25",
       "title": "Empty Business Premises Alone Do Not Prove Tax Evasion: Agra GSTAT - TaxGuru",
@@ -6936,250 +7184,6 @@
         "High Courts"
       ],
       "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "184e25e99ee94385fdf9",
-      "title": "Christian Minority School Can't Dismiss Approved Teacher Merely For Leaving Religious Congregation: Calcutta High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-11T17:27:03+00:00",
-      "url": "https://www.livelaw.in/high-court/calcutta-high-court/2-christian-minority-school-cant-dismiss-approved-teacher-merely-for-leaving-religious-congregation-calcutta-high-court-562195",
-      "image": "https://www.livelaw.in/h-upload/2022/03/09/411568-370815-calcutta-high-court-delayed-investigation.jpg",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "f0515574b194dd8642f7",
-      "title": "Google India Not Liable For Defamatory Content Published On YouTube: Karnataka High Court Quashes Criminal Case",
-      "source": "LiveLaw",
-      "published": "2026-12-11T16:55:10+00:00",
-      "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-criminal-defamation-against-google-india-562242",
-      "image": "https://www.livelaw.in/h-upload/images/google.jpg",
-      "description": "",
-      "categories": [
-        "Criminal Law",
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "b471242f4561c35d0c2b",
-      "title": "State Bar Council Can Intervene In Bar Association Elections If Authorised By Association's Own Bylaws: MP High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-11T16:37:55+00:00",
-      "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-daba-bylaws-allows-state-bar-council-to-constitute-ad-hoc-committee-562238",
-      "image": "https://www.livelaw.in/h-upload/2022/05/03/416524-madhya-pradesh-high-court-gwalior-bench.jpg",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "71059c1ca02dd9a2b8cd",
-      "title": "Calcutta High Court Sets Aside Passport Impounding Order, Slams Authorities For Impounding Passport Before Issuing Formal Order",
-      "source": "LiveLaw",
-      "published": "2026-12-11T16:31:06+00:00",
-      "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-sets-aside-passport-impounding-order-slams-authorities-for-impounding-passport-before-issuing-formal-order-562237",
-      "image": "https://www.livelaw.in/h-upload/images/passport-act-min.jpg",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 47,
-      "priority": "Relevant"
-    },
-    {
-      "id": "7c8c1e7a13343f1a294c",
-      "title": "Tender Irregularities Scam | Two Chargesheets Filed Before Special Court: DVAC Tells Madras High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-11T16:30:01+00:00",
-      "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-tender-irregularities-scam-chargesheet-filed-562236",
-      "image": "https://www.livelaw.in/h-upload/2023/03/03/461805-madras-high-court.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "5e4715dc7a7f44049971",
-      "title": "“In Preliminary Stage”: Madras High Court Refuses To Entertain Plea Against Proposed Secretariat Complex In Chennai",
-      "source": "LiveLaw",
-      "published": "2026-12-11T16:25:43+00:00",
-      "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-plea-against-new-secretariat-preliminary-562235",
-      "image": "https://www.livelaw.in/h-upload/2026/04/09/666664-chief-justice-sa-dharmadhikari-justice-g-arul-murugan-madras-hc.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "9608521df0b1e957f46e",
-      "title": "Twenty-Month Delay After Personal Hearing Warrants Fresh GST Assessment: Madras HC - TaxGuru",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-11T16:02:13+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLVdoaU51bFhUcXF0T2pJemZzZEJnX2o1Z1hSamh1V2VCbFJQb3JBdHktWTAxTFpOaEFjWDA0RTJMU0NSWGJkSk5HeFlaQVl0d0VrYW5hU2l2eF9MLXUyWGpqbXNzRFJKTC1VUVQ4TC1ZUGQ4WUozYlBvWm4yWHUxZzU3VlJuS0preXFJUnFCbDFNVzV4aDMyQ1BhdGZ1M1ExMnRFOGg2aEVDWE42TjlCNWJMeWp5X1Z5a19EVlR3?oc=5",
-      "image": "",
-      "description": "Twenty-Month Delay After Personal Hearing Warrants Fresh GST Assessment: Madras HC &nbsp;&nbsp; TaxGuru",
-      "categories": [
-        "GST"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "f6d9cfd5793665d56577",
-      "title": "Closure of GST Investigation Does Not Automatically Entitle Taxpayer to Refund: Rajasthan HC - TaxGuru",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-11T15:50:22+00:00",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT0d3WTQ0VXBWMVhGT1h2OGk0bVNfVUlRb1ljOVZvWmlnQzluR2dpOVFrcW13ZnBWdURrOXJzdEdCQzVNNlg1MUwtNXUwdmNsQWVVdHpoMzlrQjM4VE4yZnAxWW42TFJQNGc4bklKMzdSc1hvb3ZOTnQwaWpsSEg4emIwakFaVVRWYkRUWE83Z2FVUEwxNWI3VXNySmhMU3RGaDJLVWhXRHdQekhRME8wYkV2VzdBMGdRZFFhQ2ZHd0hSWi16?oc=5",
-      "image": "",
-      "description": "Closure of GST Investigation Does Not Automatically Entitle Taxpayer to Refund: Rajasthan HC &nbsp;&nbsp; TaxGuru",
-      "categories": [
-        "GST"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "22074f78a2688becc81f",
-      "title": "GST Recovery From Directors Without Section 89 Notice Invalid: Telangana HC - TaxGuru",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-11T15:49:47+00:00",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX01YRzhYVUNKLUxYRHpZN3YtbkdBMlZZdG5kUlM4MDNyRXhZZUZOWHRBNEVRYnFiN0hJYXZwa3hMVWR0Zm9qZVJ0SmYtY2J5NF8xc3BMeGF5YmZNNUhFRDM2dWExY2M5alQzbnhBUDVkVDk5N2VXQmxxLWQ3cjRfaDd5a1dadUtYVndPNnFmSG9sX0ZFYlBDU1VaV2dnQmExTy1JRGMxVmZocTRMemFGendkRGVtdw?oc=5",
-      "image": "",
-      "description": "GST Recovery From Directors Without Section 89 Notice Invalid: Telangana HC &nbsp;&nbsp; TaxGuru",
-      "categories": [
-        "GST"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "fb36fbeed1467c6e3471",
-      "title": "GSTAT Delhi Defers ₹8.82 Crore GST Refund Claims Pending SC Ruling on Land Deduction - TaxGuru",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-11T15:48:54+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1loYTFiaW9mUUs1anlWWTRhcEpXZ0pTSVJ0R2labXV2cGg4WmE3QVFDSFFIM0xGbnFFRDBxZXNyVUlQVFJjN25UbF81S25MUlRkUWtJT1Z0azNlMlltaTFucTdObklJdGZwMU1MYS1VLW5SUXo2T19FZTlsZUVHXzE4cmJ4a3llNXF5VXBZV0JrOWZuMGxsb1k2YUtDbjdrbXlqSE5abXhQbU1wY0N0UWlWcUQzYVZOQWRrZDVaV1pmaS1tWVFjSQ?oc=5",
-      "image": "",
-      "description": "GSTAT Delhi Defers ₹8.82 Crore GST Refund Claims Pending SC Ruling on Land Deduction &nbsp;&nbsp; TaxGuru",
-      "categories": [
-        "GST",
-        "Tribunals"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "a81bae27bcdcff3795ea",
-      "title": "CA’s Failure Does Not Excuse GST Non-Filing, but Revocation Application Permitted: Delhi HC - TaxGuru",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-11T15:47:52+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVkpMUGNNTkJoOHYyQXdDWnJCNnJwRWlWOHRrTEdLQWlWYWo2cmZoMWUtbjFkRkV4RVhYUnRrY2taZHM2TDJQem4zbUZaOWVLQzQtZENnekJQWE93UmdzZ0hLNXhJdlVScWoxQi1OeTV5QXZFUXR2bldVdTVtRk5mUnRCTXkwYUZxZjk2Mk4zQ3d3TUZBdURoV0hlX3p5bFNCMmhoZ3dmejNaSFB1ODl1Y1pfVm9VS3l6RmRzWklFNkszczg?oc=5",
-      "image": "",
-      "description": "CA’s Failure Does Not Excuse GST Non-Filing, but Revocation Application Permitted: Delhi HC &nbsp;&nbsp; TaxGuru",
-      "categories": [
-        "GST"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "bfb2da2a00503a0a32ce",
-      "title": "Uttarakhand High Court Grants Bail To Man Accused Of Abetting Wife's Suicide, Notes Suicide Note Was Not Forensically Examined",
-      "source": "LiveLaw",
-      "published": "2026-12-11T15:45:40+00:00",
-      "url": "https://www.livelaw.in/high-court/uttarakhand-high-court/uttarakhand-high-court-grants-bail-man-accused-abetting-wife-suicide-562160",
-      "image": "https://www.livelaw.in/h-upload/2026/04/24/669668-uttarakhand-hc-justice-alok-mahra.webp",
-      "description": "",
-      "categories": [
-        "Criminal Law",
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "5dd50dcd1ad2cf460a87",
-      "title": "Prison Authorities Can't Reclassify IPC Offences As Terrorist Activities To Deny Furlough: Delhi High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-11T15:41:49+00:00",
-      "url": "https://www.livelaw.in/high-court/delhi-high-court/prison-authorities-cant-reclassify-ipc-offences-as-terrorist-activities-to-deny-furlough-delhi-high-court-562234",
-      "image": "https://www.livelaw.in/h-upload/2020/07/24/378795-justice-anup-jairam-bhambhani.jpg",
-      "description": "",
-      "categories": [
-        "Criminal Law",
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "a6789bc4f15a0d885030",
-      "title": "Wrestler Vinesh Phogat Moves Delhi High Court Against WFI's Six-Month Suspension",
-      "source": "LiveLaw",
-      "published": "2026-12-11T15:39:26+00:00",
-      "url": "https://www.livelaw.in/high-court/delhi-high-court/wrestler-vinesh-phogat-moves-delhi-high-court-against-wfis-six-month-suspension-562233",
-      "image": "https://www.livelaw.in/h-upload/2026/05/22/675667-vinesh-phogat-delhi-high-court.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "8b2f3636ffebec6747c0",
-      "title": "Rule 88B Proviso Applies Retrospectively to GST Interest: Delhi HC - TaxGuru",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-11T15:33:50+00:00",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc01hajRXQ2k5SE5MN2F0d1NLZTZlVnNlYUdfTGlUNUpzZVZETnFlaGVlMy01VG1vc1dpd2loQkNsU3ItYXRjLXBYb3ZIbjVvMHNUOF8wWVl0ZGgyYUh0R2hFWmxyQWwyN0c3VXJHQjByVEhUdUstZFJyNzd2TUE1V1hzSmF3dFc2dVhQLXZfenFQbi1SSl95M05Cd1B5bVFfTm84dUROTlpoNFN6?oc=5",
-      "image": "",
-      "description": "Rule 88B Proviso Applies Retrospectively to GST Interest: Delhi HC &nbsp;&nbsp; TaxGuru",
-      "categories": [
-        "GST"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "a9ce0970d060390495e5",
-      "title": "Unexplained Business Bank Deposits Can Establish Suppressed GST Turnover: GSTAT Prayagraj - TaxGuru",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-11T15:30:20+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTGRZWUw3aE1LOTRqbVlVMEhnYjkwTzNEQ3NvbTFQYmVXTzNMRXhFQ3BNa3JwUy1zai1YTHdSeldkUDlnakZacXBnSDRRYnBIcVRtdVQ2N1l2ZEdrRW1pb2ZoMncwc2d4REE2a0hTVkl0emMwSnQ4TDBoSk1DWmJsMFpUYXB0NFFCYzl2ZUw3dHlvbGdPUGhkalNVeFBnaXZWNDhqRkRTTFdndXd0d1dHRnpIMWdoQl96SGVncDZ3eTRvTjY2UnZhN0Fn?oc=5",
-      "image": "",
-      "description": "Unexplained Business Bank Deposits Can Establish Suppressed GST Turnover: GSTAT Prayagraj &nbsp;&nbsp; TaxGuru",
-      "categories": [
-        "GST",
-        "Tribunals"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "9bcd8fd8c2720ce8cf25",
-      "title": "EOU-Specific GST Refund Procedures Not Applicable to EPCG Supplies: GSTAT Kolkata - TaxGuru",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-11T15:29:37+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcHYtcDEzYTBjeXRnalVzTnQ1eHRNY1c5X3RQTk5fd2RCVGlRNlUyZ0tfYlVwODgxZUxHV2NXR2NjNmFGeVFyOWtaazJjVGxGcTVVZ3hLTmVBS3BWV3ZZUEtoOGhJUlZaVXVzYTlTTnBNRWYyM1h3Y2xYVEl5d1BpbVY3NjhZZ2hHSThSN3JpdHJzRmxfNUFSMmlkc2NzTl9vOTlCUVpGc09iSVJrSEswblBKdV9ycDM4YjliTFk4ZU8?oc=5",
-      "image": "",
-      "description": "EOU-Specific GST Refund Procedures Not Applicable to EPCG Supplies: GSTAT Kolkata &nbsp;&nbsp; TaxGuru",
-      "categories": [
-        "GST",
-        "Tribunals"
-      ],
-      "importance_score": 30,
       "priority": "General"
     }
   ]
