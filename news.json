@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-19T18:31:43.942004+00:00",
+  "last_updated": "2026-12-19T22:15:35.275428+00:00",
   "article_count": 500,
   "sources_checked": 3,
   "articles": [
@@ -59,6 +59,20 @@
         "High Courts"
       ],
       "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "a2017255014e12d6e79f",
+      "title": "GST from 1 January 2027: What Changes for Businesses - Kashmir Despatch",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T14:19:29+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc2ZkRnA0Y3ROUnBHS0lCYXJHZUdtelNpOVdFZ2lUY0daTDZJTEdVenAwTFJNUU5VMGNveHh1dXVVd09uNVRyWmhPeUtrVkFCZ2ZscjFoZGc4N3ctSHhWZmpzVC16VFhvVkQwUHROUV9LWE5MM0xnZjhBV056U3FZWkU5MHdDRTQ?oc=5",
+      "image": "",
+      "description": "GST from 1 January 2027: What Changes for Businesses &nbsp;&nbsp; Kashmir Despatch",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
       "priority": "General"
     },
     {
@@ -7188,20 +7202,6 @@
       "description": "",
       "categories": [
         "Tribunals"
-      ],
-      "importance_score": 20,
-      "priority": "General"
-    },
-    {
-      "id": "d1e540e48347351171e8",
-      "title": "Assistant Manager (Data Privacy) Vacancy At Deloitte Touche Tohmatsu India LLP",
-      "source": "LiveLaw",
-      "published": "2026-12-16T09:08:24+00:00",
-      "url": "https://www.livelaw.in/job-updates/assistant-manager-data-privacy-vacancy-at-deloitte-touche-tohmatsu-india-llp-562832",
-      "image": "https://www.livelaw.in/h-upload/2025/07/21/611150-deloitte.webp",
-      "description": "",
-      "categories": [
-        "General Legal News"
       ],
       "importance_score": 20,
       "priority": "General"
