@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18T21:13:01.398453+00:00",
+  "last_updated": "2026-12-19T00:38:30.654789+00:00",
   "article_count": 500,
   "sources_checked": 3,
   "articles": [
@@ -32,6 +32,22 @@
       ],
       "importance_score": 55,
       "priority": "Relevant"
+    },
+    {
+      "id": "c6c31f2fa933af218991",
+      "title": "Bail Granted in Alleged Fake GST ITC Case After Four Months in Custody: Orissa HC - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-18T18:26:13+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUjZTX3RoMWdkczM5M0hKVUo3NDBiZkRQRnh6NlZyS25UNVJsY3BSME00OFZjbjVXT0NsMGxmZjB2ZEpFTDEzcVo5ZzIxVXozR0tqM2hCMlA5YXo2dlVEQ19qNHNuWmtQaWloalNQUjRyRktDOUVFMGFYYkFlcW5vUDVPaDI0SGpGLVZONTdHNnZ4RU5QMHZHcXA0bDJLNmtadzZESTIzdWJYeXpnM0E?oc=5",
+      "image": "",
+      "description": "Bail Granted in Alleged Fake GST ITC Case After Four Months in Custody: Orissa HC &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Criminal Law",
+        "Family Law"
+      ],
+      "importance_score": 30,
+      "priority": "General"
     },
     {
       "id": "e932b510fbd9e98d446b",
@@ -7198,20 +7214,6 @@
         "Criminal Law"
       ],
       "importance_score": 20,
-      "priority": "General"
-    },
-    {
-      "id": "a53259be0bc71f4c65f7",
-      "title": "Kerala High Court Issues Notice On Plea Against Blocking Of Commentator Ajmal Haneef's Facebook Page 'AJUzone'",
-      "source": "LiveLaw",
-      "published": "2026-12-15T16:11:03+00:00",
-      "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-ajuzone-meta-facebook-page-blocked-562737",
-      "image": "https://www.livelaw.in/h-upload/2022/05/05/416665-fb-meta.jpeg",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
       "priority": "General"
     }
   ]
