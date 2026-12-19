@@ -1,9 +1,695 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-19T06:23:16.529168+00:00",
+  "last_updated": "2026-12-19T13:19:57.923433+00:00",
   "article_count": 500,
   "sources_checked": 3,
   "articles": [
+    {
+      "id": "f0363225192765d7e18f",
+      "title": "Public Toilet Services at Kumbh Mela Exempt from GST Even without Collection of User Charges: GSTAT Sets Aside ₹26.19 Crore Demand [Read Order] - Taxscan",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T13:02:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQb0lWVTFKSGVTSjU4MGczeHB5YWVxZW0tSEFSNlZLN25xOHU0RExiVFFZZjFuU0k0RUNKUGh5R0hDTm5SQWxTelFtRUJlaEE5S3ByMEtFY2sxbkQyMVdxcktENDR5RUVKNEZyaWNRX3VQZVBORHNmVGdhblBSb0dzQmZlQjJTcloySEtlcW1pOUxaVEp0Qk5mNHZMODNiQnFpdV9CVkxZU2oyQ0dnMlRHQVdyakFsZFFyZmpqTFBXa1kzWE9rM2Z2OFNDVDlYOG94Wk50MkJFVm9qbHpnVHQxT0UxN3UxZVVERWhpallxTGliY2xUWnhsaA?oc=5",
+      "image": "",
+      "description": "Public Toilet Services at Kumbh Mela Exempt from GST Even without Collection of User Charges: GSTAT Sets Aside ₹26.19 Crore Demand [Read Order] &nbsp;&nbsp; Taxscan",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 45,
+      "priority": "Relevant"
+    },
+    {
+      "id": "9be36923d899d4d32cb2",
+      "title": "Beyond Logos And Brand Names: The Growing Importance Of Non-Traditional Trademarks",
+      "source": "LiveLaw",
+      "published": "2026-12-19T12:44:59+00:00",
+      "url": "https://www.livelaw.in/law-firms/law-firm-articles-/beyond-logos-brand-names-growing-importance-non-traditional-trademarks-563395",
+      "image": "https://www.livelaw.in/h-upload/2026/12/18/718135-346576.webp",
+      "description": "",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "2f5f8e5725887b86d4d6",
+      "title": "Dua Associates Advises RateGain Travel Technologies Limited On INR 340 Crore Term Loan Facility From HDFC Bank Limited",
+      "source": "LiveLaw",
+      "published": "2026-12-19T12:37:08+00:00",
+      "url": "https://www.livelaw.in/law-firms/deals/dua-associates-advises-rategain-travel-technologies-limited-on-inr-340-crore-term-loan-facility-hdfc-bank-limited-563394",
+      "image": "https://www.livelaw.in/h-upload/2026/12/18/718134-3455667874.webp",
+      "description": "",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "def8a21a20fdf0e2dd34",
+      "title": "“Seen Cases In Delhi Where Accident-Causing Cars Became Buses & Trucks Overnight Due To Police Manipulation”: Justice Manmohan",
+      "source": "LiveLaw",
+      "published": "2026-12-19T12:25:45+00:00",
+      "url": "https://www.livelaw.in/top-stories/seen-cases-in-delhi-where-accident-causing-cars-became-buses-trucks-overnight-due-to-police-manipulation-justice-manmohan-563376",
+      "image": "https://www.livelaw.in/h-upload/2024/11/28/573522-justice-manmohan-and-sc.webp",
+      "description": "",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "037b5f951b63b3dd99c9",
+      "title": "Calcutta High Court Discharges Two From SC/ST Act Case Over Alleged Use Of 'Junglee Holchu' Slur Against Tribal Doctor",
+      "source": "LiveLaw",
+      "published": "2026-12-19T12:25:15+00:00",
+      "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-discharges-two-from-scst-act-case-over-alleged-use-of-junglee-holchu-against-tribal-doctor-563347",
+      "image": "https://www.livelaw.in/h-upload/2022/03/09/411568-370815-calcutta-high-court-delayed-investigation.jpg",
+      "description": "",
+      "categories": [
+        "High Courts"
+      ],
+      "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "42d68b4c2ba4576a7a55",
+      "title": "[Advertisement] ILW Institute Launches Advanced Legal Drafting v7.0 With 12 Practical Modules; Live Classes To Begin On January 16, 2027",
+      "source": "LiveLaw",
+      "published": "2026-12-19T12:12:58+00:00",
+      "url": "https://www.livelaw.in/lawschool/diploma-certificate-courses/ilw-institute-launches-advanced-legal-drafting-course-v7-2027-563393",
+      "image": "https://www.livelaw.in/h-upload/2026/12/18/718177-53474556.webp",
+      "description": "",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "08b8a23f9bcf3eb5e297",
+      "title": "UP Assistant Professor Recruitment 2026 | Allahabad High Court Expects UPESSC To Apply Migration While Declaring Written Exam Result",
+      "source": "LiveLaw",
+      "published": "2026-12-19T12:12:49+00:00",
+      "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-up-assistant-professor-recruitment-2026-merit-based-migration-written-result-563392",
+      "image": "https://www.livelaw.in/h-upload/2026/05/18/674633-justice-rajan-roy-justice-abdhesh-kumar-chaudhary-lucknow-bench-allahabad-high-court.webp",
+      "description": "UPESSC could not give a categorical reply on whether meritorious reserved candidates would be migrated to unreserved vacancies.",
+      "categories": [
+        "Service Law",
+        "High Courts"
+      ],
+      "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "02d9349bf4f6292929d5",
+      "title": "Allahabad HC Stays Balance GST Recovery Subject to 30% Tax Deposit - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T11:55:53+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVEpMOWZ4RW5QaGxTSXRfVThOSnA3T3FhMEVxTXpOekozVVVUczNQWFhJcmdESDk3UlZnQy1JMmFiVmtTdU5UQUhrN25XcWJhNjRmNjUtRUhtRTRwQVd4NjhVZzdPUDV2SkQ5ekJIU3ktTUp1RHI1RVZRZDBCV1lHODVpSmJwR1pzOVAzM0NxZkJHd0dyOFkzUHZrSkh3cmNhM0ZHdG1VNHJtcDRadHVzUVFqaWJsd2s?oc=5",
+      "image": "",
+      "description": "Allahabad HC Stays Balance GST Recovery Subject to 30% Tax Deposit &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "90651805136d68db3fdf",
+      "title": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship",
+      "source": "LiveLaw",
+      "published": "2026-12-19T11:50:56+00:00",
+      "url": "https://www.livelaw.in/news-updates/delhi-court-orders-fir-against-sonia-gandhi-over-alleged-voter-roll-entry-before-citizenship-563371",
+      "image": "https://www.livelaw.in/h-upload/2025/09/11/619921-sonia-gandhi-rouse-avenue-district-court.webp",
+      "description": "The allegations levelled in the complaint duly disclose commission of cognizable offences, the Court observed.",
+      "categories": [
+        "Criminal Law"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "2743d79664623c74b135",
+      "title": "2026 LiveLaw (SC) 1332 | Pushpa Kosle & Ors. v Ajay Kosle",
+      "source": "LiveLaw",
+      "published": "2026-12-19T11:50:31+00:00",
+      "url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1332-pushpa-kosle-ors-v-ajay-kosle-563390",
+      "image": "https://www.livelaw.in/h-upload/2026/11/03/709551-justice-vikram-nath-justice-aparesh-kumar-singh.webp",
+      "description": "",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "6351b6d6287ff27c1455",
+      "title": "Non-Disclosure Of Income By Husband Invites Adverse Inference In Maintenance Proceedings : Supreme Court",
+      "source": "LiveLaw",
+      "published": "2026-12-19T11:49:38+00:00",
+      "url": "https://www.livelaw.in/supreme-court/non-disclosure-of-income-by-husband-invites-adverse-inference-in-maintenance-proceedings-supreme-court-563389",
+      "image": "https://www.livelaw.in/h-upload/2026/11/03/709551-justice-vikram-nath-justice-aparesh-kumar-singh.webp",
+      "description": "",
+      "categories": [
+        "Family Law",
+        "Supreme Court"
+      ],
+      "importance_score": 45,
+      "priority": "Relevant"
+    },
+    {
+      "id": "0f686611f6993322f628",
+      "title": "Apprenticeship Training At Central Coalfields Limited",
+      "source": "LiveLaw",
+      "published": "2026-12-19T11:24:17+00:00",
+      "url": "https://www.livelaw.in/job-updates/apprenticeship-training-vacancy-at-central-coalfields-limited-563387",
+      "image": "https://www.livelaw.in/h-upload/2025/02/18/587408-job-hiring.webp",
+      "description": "",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "76e7de6528ae1fbf654c",
+      "title": "GST order passed against a dead proprietor is a nullity: Rajasthan High Court - The PinkCity Post",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T10:38:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmJhMEFfVzhGaG9uRy00WFBWMDVNNFU1LTBNM09oNXZRY2x6V2EtTk83d09JcFpub21ILTdfN042VURrUnBETjg4Y3ItTjV1QS15cGNyandEV1VYMFd1Yzh0UlpmdzIwallUVjMtSkhmNTRxWUJQX19rdGttdm1sa1c5R3pVTkhNOGhKXzZpbkJ2ZkJleXRIRmc4RF9PRzVGZUVKYm5ocTktdw?oc=5",
+      "image": "",
+      "description": "GST order passed against a dead proprietor is a nullity: Rajasthan High Court &nbsp;&nbsp; The PinkCity Post",
+      "categories": [
+        "GST",
+        "High Courts"
+      ],
+      "importance_score": 42,
+      "priority": "General"
+    },
+    {
+      "id": "afd6ba44d8097fa8ff13",
+      "title": "LiveLaw Gujarat High Court Monthly Digest: November 2026",
+      "source": "LiveLaw",
+      "published": "2026-12-19T10:30:32+00:00",
+      "url": "https://www.livelaw.in/high-court/gujarat-high-court/livelaw-gujarat-high-court-monthly-digest-563294",
+      "image": "https://www.livelaw.in/h-upload/2026/07/02/683727-gujarat-high-court-monthly-digest.webp",
+      "description": "",
+      "categories": [
+        "High Courts"
+      ],
+      "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "f2c6f72e432a5ce3a1ff",
+      "title": "Right To Shelter Does Not Confer Right To Occupy Public Land: Calcutta High Court Upholds Eviction Of 500 Families From Railway Land",
+      "source": "LiveLaw",
+      "published": "2026-12-19T10:26:01+00:00",
+      "url": "https://www.livelaw.in/high-court/calcutta-high-court/decades-of-residence-on-railway-land-cannot-justify-unauthorised-occupation-calcutta-high-court-dismisses-residents-plea-563346",
+      "image": "https://www.livelaw.in/h-upload/2022/03/09/411568-370815-calcutta-high-court-delayed-investigation.jpg",
+      "description": "",
+      "categories": [
+        "High Courts"
+      ],
+      "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "12b1b67e9bd238f5c44d",
+      "title": "CPM, BJP challenge Satheesan’s claims on GST revenue growth - A2Z Taxcorp LLP",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T10:08:30+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQmhTNVI3TzFWQnpJUUpBOF9fZmQ4anlTRjlndzN3S3FUMnYwUG5JMjQ1Q09ENFJnQXVUYUduU2NZY3pCXzhuNlQ3bDhTdGdxS1U2R1VvcHFKRkRoY0IzQkZvdzh5SU01R0ZXMnh4dHNHWGNUME9XdmUwenFzT3pmN3FqTVFhMmlj?oc=5",
+      "image": "",
+      "description": "CPM, BJP challenge Satheesan’s claims on GST revenue growth &nbsp;&nbsp; A2Z Taxcorp LLP",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "1f8e56c3c6ac6c4e68fc",
+      "title": "Bills on private universities, GST set to be introduced in Delhi Assembly - A2Z Taxcorp LLP",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T10:08:26+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYkdvVnFYSkIxQnpQR2o3ZGpoandSVUE5c0l2WDRManNtNHhpRjBpOTdXWnNnNFdqTm5BckRrVG5VWDEtLUhBeWdYbFJ2cHhiMXpVY09FX0E2OFNVeFFidkdISGhFei1nRHJyWTgza09Hd1cxTUxjWU13ZEFiV0N5VGhwR2Q3ZmpUWWVhNExOcms5N1F2cVdoS0pWaUE?oc=5",
+      "image": "",
+      "description": "Bills on private universities, GST set to be introduced in Delhi Assembly &nbsp;&nbsp; A2Z Taxcorp LLP",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "53fe3cd825757457b5d9",
+      "title": "GST Demand Under Section 74 Set Aside for Re-adjudication Under Section 73: Karnataka HC - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T09:51:25+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ2ZIUGY5LVhOa0pZQW9XZmJwNXVfUmtDeEFfNEJhblJlSkZMU21HbC11a3Vsdk8wTmNPMUtyUUsteFFDaGFwR2diMWFHUXdTcDhXUHR4N3pyaGlaTWtVU3FWcjhVNndDNG5TdVN4a3g0MFg4UDRXS1hrXzhUUFpKeVRrVzZfcWN0Nm5vSllRUERhZFh3T0llSlpGQ3MwSVg4WEJvaEh0NE0tSHRr?oc=5",
+      "image": "",
+      "description": "GST Demand Under Section 74 Set Aside for Re-adjudication Under Section 73: Karnataka HC &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "a6ecc15574ac2a0db0c7",
+      "title": "Unmarried Daughter Can't Be Denied Family Pension Due To Objections From Siblings: Tripura High Court",
+      "source": "LiveLaw",
+      "published": "2026-12-19T09:40:56+00:00",
+      "url": "https://www.livelaw.in/high-court/tripura-high-court/unmarried-daughter-cant-be-denied-family-pension-due-to-objections-from-siblings-tripura-high-court-563353",
+      "image": "https://www.livelaw.in/h-upload/2026/10/28/708606-justice-biswajit-palit-tripura-hc.webp",
+      "description": "",
+      "categories": [
+        "Service Law",
+        "High Courts"
+      ],
+      "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "5406a1914c73f531a986",
+      "title": "Delhi Riots Larger Conspiracy Case: Court Grants 4-Day Interim Bail To Umar Khalid To Visit Ailing Mother",
+      "source": "LiveLaw",
+      "published": "2026-12-19T09:39:12+00:00",
+      "url": "https://www.livelaw.in/news-updates/delhi-court-grants-4-day-interim-bail-to-umar-khalid-riots-larger-conspiracy-case-563377",
+      "image": "https://www.livelaw.in/h-upload/2022/03/14/412054-umar-khalid-01.jpg",
+      "description": "",
+      "categories": [
+        "Criminal Law"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "81d9f87190b12145d83d",
+      "title": "Taxable Rental Income Cannot Override Blocked Credit Restrictions on School Building Construction: GSTAT Kolkata - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T09:37:45+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVFhvVm5sdWt0bGhwVzM1WDhfQ2dYU0tHaGxqYTFxcTN2NEZiY05SR3hFZE54bHZGR2xRaTdOTUZZenIwWWZ2VTN6QkZhR2JOQ0Y5MFBMY3BzbkJaSy1xWEp3WWI3enpTOVVvLVJuYURoR2UzS3VRWGRhNHRDc2lzS1BLTFVkN1poTmpsdjIyRFJHMHRQc2VBQ1c5a19ROG1lVDZfR1o5MkVqaGpEWV9nNGhxYW5RN2UxOWtQTFRKQnhpNnlob3pRdlJaTWNPck94NlFUN1lEaU1tQXlkWVVvQl9XaWc4d1hxbGc?oc=5",
+      "image": "",
+      "description": "Taxable Rental Income Cannot Override Blocked Credit Restrictions on School Building Construction: GSTAT Kolkata &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "9fcd59ecf172d30b4e0a",
+      "title": "GST Interest Not Payable on Differential Tax Paid Through Credit Ledger: GSTAT Ernakulam - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T09:33:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3Q5QnF6NC1VU1VnTDh1b0Z5ZmctTk4wc05KOHR4MUpjM1Q4Rmh3Z2RKR2dfVVMwNXF6S05iWXF0cUZ1VlIyOERrVjFtM3Z6SDhZZVR2aENPUWNDSWFLay1jcjFrdG41dVB6Sk5vTy1JZGU2bmtjSEt0djBNdl9pV1huZko0blRlWGRRT1A4dFY3X2QzZW02V1NkOFNmUGFvQWJUdHVLVDAwcTdOWWNDWjlsSlI4STRSREl3UmhRYw?oc=5",
+      "image": "",
+      "description": "GST Interest Not Payable on Differential Tax Paid Through Credit Ledger: GSTAT Ernakulam &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "04e542478b64905a3b0d",
+      "title": "GST Orders Passed by Deputy Commissioner Appealable Under Section 107: GSTAT Dehradun - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T09:32:35+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0ZrTlBaLUMwcm1XVnhkeERhMEd0SWwyVUVOSVRqcldzUVU2U09PY0Y0QXNlWlhnUXBma1Ffc3ZQRk9ySjBvNGJ0cXJsWHB3WHlXM2hpRHpPLUpsQlFweElhQ0ZOWEFFb1NxS0JMUFEyQTdyZVhNWnAzb0VFd1R1T29BMVZCb29sYV9mVzdyWnQtZjdCZkt5WU5QSEQ5ZnlmMmJVRFNjUVFnSFpiMDEtZXhhMTdya0dlN05DcWJB?oc=5",
+      "image": "",
+      "description": "GST Orders Passed by Deputy Commissioner Appealable Under Section 107: GSTAT Dehradun &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "3f3a978e976638d50301",
+      "title": "Karnataka HC Sets Aside ₹8.50 Lakh GST Deduction From Land Compensation - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T09:31:05+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTW53YW8xQTY2WlBLUW1KVFgyTjcwWDhqTE9weUNCdFBKY085RjZaT0xQcVNPWjVkel9XZDlnaURqU045bUZVMjNHYlFDUGpud3pPWVFhbWl4SGM3SDEzRUZBN2lOTGlBSjZiVkxnbEVHdmRNeXZZa2JpaEtLVUdwSjFDTVN1bXV1RXY1cWktcHBSRkFLai1xRXkwX3BKMHpHX0JFVTVMX0FwT3hv?oc=5",
+      "image": "",
+      "description": "Karnataka HC Sets Aside ₹8.50 Lakh GST Deduction From Land Compensation &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 45,
+      "priority": "Relevant"
+    },
+    {
+      "id": "f9701eb96303b3b08654",
+      "title": "GST Refund Cannot Be Denied on Grounds Beyond Show Cause Notice: GSTAT Bhopal - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T09:30:30+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXRQOTdiTjRhQ2FwZUVUQjh6RDltZDNGcVhtMDlUWF9aemR5QXpteHlsaFZ2S1hlT0g1YUh2V3pIMFVuQTdZMzNKTE8yX1RIajU3cTVhSEFMb2taS2UwcUw2WXdRM0ZrTzZZX3ZIdEVjQ0oyXzZGVnppWHNwb3JISEtyYm5Lb08zVE14NmgwdzBsNjlNdEV3UGxnWl91LVpQeUpwS0Rn?oc=5",
+      "image": "",
+      "description": "GST Refund Cannot Be Denied on Grounds Beyond Show Cause Notice: GSTAT Bhopal &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "da3f3b72ee0821f361b2",
+      "title": "Cybercrime Meets Intellectual Property: Can Budapest Convention Safeguard Trade Secrets And Copyright?",
+      "source": "LiveLaw",
+      "published": "2026-12-19T09:30:25+00:00",
+      "url": "https://www.livelaw.in/lawschool/articles/cybercrime-meets-intellectual-property-budapest-convention-safeguard-trade-secrets-copyright-563211",
+      "image": "https://www.livelaw.in/h-upload/2019/11/18/366792-cyber-crime-3.jpg",
+      "description": "",
+      "categories": [
+        "Intellectual Property"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "e97b4f43839a63dbb653",
+      "title": "Prior Notice Mandatory for Adverse GST Rectification: Delhi HC - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T09:29:46+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa0c0b051MHRXOW9RUTBkRU9odjVrQ3ZoT1QtNUhUVnVpUGtHS0JmSjlJclZGWEJ4Q3hOemF0LUdKQ01qVmR2MGFDRnJHUXFfQWxfTUI2anYyMnQ5Smk0cmJiN3RhRUt2TGNxdDhaTkJ1MV9lZHVwb0lBQzc4cFpVdGVqZl9QSVNwX29ycjVRdUVNVnlzRjlqMXJRRVBwc01NQ2pUTWpB?oc=5",
+      "image": "",
+      "description": "Prior Notice Mandatory for Adverse GST Rectification: Delhi HC &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "bf4d2605469cc4eea8d7",
+      "title": "GST Appeal Merits Order Set Aside for Deciding Delay and Merits Together: Allahabad HC - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T09:22:14+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMmJoc2VHX056WFBZcjdJTG1SODBnVHRLU1BBMWhUS1Fqa1NMTzcwSDNYQmZUUTZzb190LWxyUmFuQzEwR0h6WHhRWUw0V2ZnbmY1cVVDbG13aGlWcWFfSHNITDM2blhybFJPanVfcjRHNktHRmJ6QWFZUWgzaE1kUzR4Ujg5Vi1SdEVzdmc3dXBlU3ZIUmFUbXBqQThIN0t3SVcyT2VFQS10enh6?oc=5",
+      "image": "",
+      "description": "GST Appeal Merits Order Set Aside for Deciding Delay and Merits Together: Allahabad HC &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "a636906484da49c9c89e",
+      "title": "#TheLawChallenge : A Weekly Quiz For The Legally Curious By LiveLaw & QShala, Attractive Prizes For Winners",
+      "source": "LiveLaw",
+      "published": "2026-12-19T09:11:26+00:00",
+      "url": "https://www.livelaw.in/top-stories/livelaw-and-qshala-weekly-quiz-563374",
+      "image": "https://www.livelaw.in/h-upload/2026/05/30/677029-qshala.webp",
+      "description": "",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "4ba287bb254b8d5ddb6b",
+      "title": "GST Section 74 Proceedings Converted Into Section 73 to Enable Amnesty Benefit: Karnataka HC - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T08:42:10+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWk1oWXRSVXBWWm1aOXlYLW1EelhiTU90ZnFCTHQ1MVUxbDNYUDNQMmM4R0o2QUJxZW13ZVh0MVZjNW9vOGt6emcydzctM2JfckllTVBqTDBhWFNxWE9XQm9kaXBHVnhYWEZBZHl2UkMzU0o3aWp5dk1KZ3Y2Q3YwVTRNNE9GVkJhZ3hya1VhN0Y3NWJSLVJIR3FwSkJiR1VjZXZ6UFZ5bXhZQ24tWDdVMFFOUVM4UGtBLXlPRXBXVGRBT0h6YmpOZw?oc=5",
+      "image": "",
+      "description": "GST Section 74 Proceedings Converted Into Section 73 to Enable Amnesty Benefit: Karnataka HC &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "a3ef58c4e1e469b23303",
+      "title": "LiveLaw Madhya Pradesh High Court Monthly Digest: November 2026",
+      "source": "LiveLaw",
+      "published": "2026-12-19T08:30:48+00:00",
+      "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/livelaw-madhya-pradesh-high-court-monthly-digest-november-2026-563292",
+      "image": "https://www.livelaw.in/h-upload/2026/07/04/684252-madhya-pradesh-high-court-monthly-digest.webp",
+      "description": "",
+      "categories": [
+        "High Courts"
+      ],
+      "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "28261c1a8f9605273c82",
+      "title": "Assignment Of Leasehold Rights Not Taxable Under GST: Allahabad High Court - LiveLawBiz",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T08:19:51+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMzl3Z3FCOG9BR3hIRi0wY2tVVlFPaGNORFJ6X2xDMHFHeXE5NUY0UFFRN1k0aVFDV3owelRYXzdJNFFHdkd4RkwyMlJ1MEw5aWNHUFA5RTRYZnF3MTNlTE4zQTg0bmlUeW1odkh2N1BFWl9vckcycmhtMlBCWnVDdGZ2akhKZkdRczZTdzBGN3gtZTJJZm1Rd0drUnh4Zmd0Q04xTmNLYndRdVJIVGFac3VnM0s3TWxjZy1mVWtWQdIBxAFBVV95cUxNNnUtcEJFNVVmaG1OVzlaUWhNQ3Jna183eDlSdE9Pa3Q2M3czcnBEMUotbDlCM284SnFveHJCdDhsWkMtdTlHanNfM21EZmgyTC1GZlNyd09DQzZiRFpoVEdwSkl5T1FyRXAydkQyQWNGdGl2UVIwUm01cmMyTGpFWTExZmR0OHJZRE1FRXVyYldzRUppeGVxTE1fMHljZkFpSW9Ja1JkS1M0NUxUZnJtU29hQUd1Tm9BNGZaTVZJbXl4cWE5?oc=5",
+      "image": "",
+      "description": "Assignment Of Leasehold Rights Not Taxable Under GST: Allahabad High Court &nbsp;&nbsp; LiveLawBiz",
+      "categories": [
+        "GST",
+        "High Courts"
+      ],
+      "importance_score": 42,
+      "priority": "General"
+    },
+    {
+      "id": "d363c66f54d0b8e08e9a",
+      "title": "Calcutta High Court Awards Compensation To Family Of Man Who Fell From Moving Train; Cites Mother's Eyewitness Testimony",
+      "source": "LiveLaw",
+      "published": "2026-12-19T07:45:42+00:00",
+      "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-awards-compensation-to-family-of-man-who-fell-from-moving-train-cites-mothers-eyewitness-testimony-563336",
+      "image": "https://www.livelaw.in/h-upload/2021/07/21/397101-mumbai-local-train.jpg",
+      "description": "",
+      "categories": [
+        "High Courts"
+      ],
+      "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "7a37fa34f6cc5f8a4621",
+      "title": "One Property Dispute, Four Statutes | Judiciary Civil Law Course",
+      "source": "LiveLaw",
+      "published": "2026-12-19T07:22:06+00:00",
+      "url": "https://www.livelaw.in/videos/judiciary-civil-law-mastery-programme-civil-law-for-judiciary-cpc-tpa-registration-act-specific-relief-act-judiciary-exam-preparation-civil-judge-exam-563367",
+      "image": "https://www.livelaw.in/h-upload/videothumb/yt_EN5H4Y8-xdg.jpg",
+      "description": "",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "ad60547208ca8281f543",
+      "title": "CBIC issues comprehensive guidelines for monitoring HSNS Cess compliance by Pan Masala Manufacturers - A2Z Taxcorp LLP",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T07:12:03+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMFNwM002c0NHMzVuRzJuR2c2ZTVzUDZOUlZ1QVNfRlpnbEhaRkt2dVpIYjZWc0JvNDZWUDhyOGtTUkdON1RDQVdpLUxiWFlldXBvQUlkMUZWWWxXM0hXV3VUWFF6ZVJlS1dweDRob25teVNyMXZkdzJrRHNUajUwa2t5b0szOEZaelgxcE5CQWMwQVhSTUFUckpJYnhRWFN6dHZ0cXpQdW5NY1ZuNTZtUy1kUi1hb0xXc0wxQk5EZzJUZw?oc=5",
+      "image": "",
+      "description": "CBIC issues comprehensive guidelines for monitoring HSNS Cess compliance by Pan Masala Manufacturers &nbsp;&nbsp; A2Z Taxcorp LLP",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "dc4d735a574718f9d78c",
+      "title": "Multi-Ingredient Mouth Fresheners Attract 18% GST As Specialised Food Preparations: GSTAT Bhopal - LiveLawBiz",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T07:10:42+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSWJtbTNYTTE2RnVzaHZnWk9WSDNiXzkyRF9LNDgwS1RvMzRFT3pYWHRDVVRyRlhtN0V4VU9Eb01aSWIySkNJbDRCX0JDRWxjVW9YR2VTUU1lemJ6UmhQYlBDcTE3Y2hadjd6TDByMFJQWmZ4aXNMV1k4Yk1NRHhXNDJMeVRBRnpKN3JURzJHQzZMQ3RZcXY1RDc3ZUx6WlVscktQcmFpUTU1VUtsTE9ELXZ5QjlQSVIxdk5VX3V4WmdIei1SZ1VQRzBzRURSV05tbUNWcVVqNNIB3AFBVV95cUxQSTBHUHFReFptM2RjNGoyeGNabzBtUEE1aHFTZDVkT2s2dVRUaDg4cTExek1VeWVab195a0tpVjI1THN5UDBmZWRLYXgxYlVkU2F2d0JhZl9JNjVPaHZSQU9WdU52V3VfZG9iS3dtRm1zbEVGNXJ0ZURjUVVrT2tiNHJ3MzNSczhxV0VnRHBtbU93a25xZ183TzVBVE1rWk9YX2dqN20wd2xySjU2cEc2V0wtb2RFekNERTRrZFpxelBGNDNBb0Uyd2FVS0VxVFNVX1JfLUM2VVhpU2Rz?oc=5",
+      "image": "",
+      "description": "Multi-Ingredient Mouth Fresheners Attract 18% GST As Specialised Food Preparations: GSTAT Bhopal &nbsp;&nbsp; LiveLawBiz",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "717eb8c44d8f8d7e97be",
+      "title": "New Vehicle Breaks Down Within Two Months Of Purchase, Requires Engine Replacement; Consumer Commission Holds Dealer, Manufacturer Liable",
+      "source": "LiveLaw",
+      "published": "2026-12-19T07:04:42+00:00",
+      "url": "https://www.livelaw.in/consumer-cases/new-vehicle-breaks-down-within-two-months-of-purchase-requires-engine-replacement-consumer-commission-holds-dealer-manufacturer-liable-563365",
+      "image": "https://www.livelaw.in/h-upload/2026/12/19/718365-eicher-polaris-pvt-ltd.webp",
+      "description": "",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "bfb582a80b768d61c9d4",
+      "title": "Director Can't Authorise Employee To File Cheque Bounce Complaint On Company's Behalf Without Board Resolution: Gauhati High Court",
+      "source": "LiveLaw",
+      "published": "2026-12-19T07:01:08+00:00",
+      "url": "https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-cheque-bounce-complaint-director-employee-563354",
+      "image": "https://www.livelaw.in/h-upload/2021/07/26/397355-cheque-book.jpg",
+      "description": "",
+      "categories": [
+        "High Courts"
+      ],
+      "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "d93b86c617694570e358",
+      "title": "2026 LiveLaw (SC) 1331 | Y. KANNEMMA VERSUS Y. LAKSHMI DEVI & ORS.",
+      "source": "LiveLaw",
+      "published": "2026-12-19T06:57:30+00:00",
+      "url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1331-y-kannemma-versus-y-lakshmi-devi-ors-563362",
+      "image": "https://www.livelaw.in/h-upload/2026/09/08/698991-644622-750x450630714-750x450600602-750x450557432-supreme-court-of-india-sc-2.webp",
+      "description": "",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "c6ba8eba45dd20833605",
+      "title": "Supreme Court Equally Divides Deceased Employee's Retirement Benefits Between Two Women Claiming To Be His Wife",
+      "source": "LiveLaw",
+      "published": "2026-12-19T06:56:15+00:00",
+      "url": "https://www.livelaw.in/supreme-court/supreme-court-equally-divides-deceased-employees-retirement-benefits-between-two-women-claiming-to-be-his-wife-563361",
+      "image": "https://www.livelaw.in/h-upload/2026/09/08/698991-644622-750x450630714-750x450600602-750x450557432-supreme-court-of-india-sc-2.webp",
+      "description": "",
+      "categories": [
+        "Supreme Court"
+      ],
+      "importance_score": 45,
+      "priority": "Relevant"
+    },
+    {
+      "id": "63adc8748f1f28bfb380",
+      "title": "Deliberately Hitting Person With Vehicle Not Automatically Murder: J&K&L High Court Converts S.302 Conviction To Culpable Homicide",
+      "source": "LiveLaw",
+      "published": "2026-12-19T06:50:36+00:00",
+      "url": "https://www.livelaw.in/high-court/jammu-kashmir/deliberately-hitting-person-with-vehicle-not-automatically-murder-jkl-high-court-converts-302-rpc-conviction-to-culpable-homicide-563333",
+      "image": "https://www.livelaw.in/h-upload/2026/12/18/718277-justice-sanjeev-kumar.webp",
+      "description": "",
+      "categories": [
+        "Criminal Law",
+        "High Courts"
+      ],
+      "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "5f6dd86e45383f659cb7",
+      "title": "GSTAT Admits Appeal Over DRC-07 Issued Under STO Designation Despite DRC-01 and Order-in-Original Being Issued by Central Tax Office - Juris Hour",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T06:46:44+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEdoeU9tRElnQ3RJRzg4SzkwWkROU1FWRDhBMGMzMy0wZ1I0Z1VyUXRmREp5bG05S183MTJBa1NDbHM5Y2xLdUk2TndWYTVlZzRxRHhMaWh2VnpIbXBNRVl6YVJYOWFwbzEzZ1YtRU1xNjVISndMMm1vNkFsT1hsYnZWSGpRczNoVkZmZA?oc=5",
+      "image": "",
+      "description": "GSTAT Admits Appeal Over DRC-07 Issued Under STO Designation Despite DRC-01 and Order-in-Original Being Issued by Central Tax Office &nbsp;&nbsp; Juris Hour",
+      "categories": [
+        "GST",
+        "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "15e018e7429810eb54c6",
+      "title": "Ensure Sikh & Non-Christian Students Are Not Forced To Participate In School Christmas Celebrations: NHRC To States, UTs",
+      "source": "LiveLaw",
+      "published": "2026-12-19T06:38:45+00:00",
+      "url": "https://www.livelaw.in/top-stories/ensure-sikh-non-christian-students-are-not-forced-to-participate-in-school-christmas-celebrations-nhrc-to-states-563344",
+      "image": "https://www.livelaw.in/h-upload/2020/07/02/377607-acquittal-of-rape-accused-after-20-yrs-in-jail.jpg",
+      "description": "The Commission has asked the States to issue advisories to educational institutions and Child Care Homes to ensure that no Sikh or non-Christian child is compelled to participate in religious celebrations without parental consent.",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "c04ead5d4413dad6c081",
+      "title": "Telangana High Court Declines Admission In PG Medical Course To Candidate Who Failed To Register, Says No Wild Card Entry In Ongoing Process",
+      "source": "LiveLaw",
+      "published": "2026-12-19T06:32:28+00:00",
+      "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-refuses-wild-card-entry-pg-medical-counselling-candidate-563285",
+      "image": "https://www.livelaw.in/h-upload/2022/06/09/421323-telangana-high-court-09.jpg",
+      "description": "",
+      "categories": [
+        "High Courts"
+      ],
+      "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "495064174d3e75704a58",
+      "title": "LiveLaw Andhra Pradesh High Court Monthly Digest: November 2026",
+      "source": "LiveLaw",
+      "published": "2026-12-19T06:31:04+00:00",
+      "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/andhra-pradesh-high-court-monthly-digest-november2026-563289",
+      "image": "https://www.livelaw.in/h-upload/2026/07/16/687164-andhra-pradesh-high-court-monthly-digest-1.webp",
+      "description": "",
+      "categories": [
+        "High Courts"
+      ],
+      "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "f90b12b2cf9d968f73cd",
+      "title": "Spouse Can Withdraw Consent To Mutual Divorce Despite Earlier Mediation Settlement: Delhi High Court",
+      "source": "LiveLaw",
+      "published": "2026-12-19T06:30:34+00:00",
+      "url": "https://www.livelaw.in/high-court/delhi-high-court/spouse-can-withdraw-consent-to-mutual-divorce-despite-earlier-mediation-settlement-delhi-high-court-563315",
+      "image": "https://www.livelaw.in/h-upload/2026/05/24/675963-delhi-high-court-6.webp",
+      "description": "",
+      "categories": [
+        "Family Law",
+        "High Courts"
+      ],
+      "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "d38eba7e439f75165fe6",
+      "title": "TAX LAW DAILY BULLETIN : 18 DECEMBER, 2026 - Juris Hour",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-19T06:24:44+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVmo4U3FUblJhaVVIQ0RfcGp0dURpNTZDT1g5VWVxRDgzLVdwSkJmQTVEZGZFdjNyZno0OFBrWHJtMkNscTRRUjZsQ3hzSnI2dXMwck5rUHZIN3lHaDhtRUJkYzVUSHVac0RQN09rNEZxNDVxd1lUVy1oa1BoNXFNUkVlcXlLQlNHcHc?oc=5",
+      "image": "",
+      "description": "TAX LAW DAILY BULLETIN : 18 DECEMBER, 2026 &nbsp;&nbsp; Juris Hour",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "3663fdd9dd5e9df540c4",
+      "title": "Supreme Court Restrains CSI Administrator From Commencing Election Process For CSI Trust Till Madras HC Decides Appeal",
+      "source": "LiveLaw",
+      "published": "2026-12-19T06:22:37+00:00",
+      "url": "https://www.livelaw.in/top-stories/supreme-court-restrains-csi-administrator-from-commencing-election-process-for-csi-trust-till-madras-hc-decides-appeal-563349",
+      "image": "https://www.livelaw.in/h-upload/2024/05/22/541069-csi-and-sc.webp",
+      "description": "The present office bearers shall continue in office till the disposal of the appeal.",
+      "categories": [
+        "Supreme Court"
+      ],
+      "importance_score": 45,
+      "priority": "Relevant"
+    },
     {
       "id": "41eb2da833120a475541",
       "title": "'Voice Is Personal To A Singer': Bombay High Court Restrains AI Exploitation Of Shreya Ghoshal's Voice, Protects Her Rights",
@@ -16,20 +702,6 @@
         "High Courts"
       ],
       "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "15e018e7429810eb54c6",
-      "title": "Ensure Sikh & Non-Christian Students Are Not Forced To Participate In School Christmas Celebrations: NHRC To States",
-      "source": "LiveLaw",
-      "published": "2026-12-19T06:01:15+00:00",
-      "url": "https://www.livelaw.in/top-stories/ensure-sikh-non-christian-students-are-not-forced-to-participate-in-school-christmas-celebrations-nhrc-to-states-563344",
-      "image": "https://www.livelaw.in/h-upload/2020/07/02/377607-acquittal-of-rape-accused-after-20-yrs-in-jail.jpg",
-      "description": "The Commission has asked the States to issue advisories to educational institutions and Child Care Homes to ensure that no Sikh or non-Christian child is compelled to participate in religious celebrations without parental consent.",
-      "categories": [
-        "General Legal News"
-      ],
-      "importance_score": 20,
       "priority": "General"
     },
     {
@@ -273,20 +945,6 @@
         "High Courts"
       ],
       "importance_score": 42,
-      "priority": "General"
-    },
-    {
-      "id": "c04ead5d4413dad6c081",
-      "title": "Telangana High Court Declines Admission In PG Medical Course To Candidate Who Failed To Register, Says No Wild Card Entry In Ongoing Process",
-      "source": "LiveLaw",
-      "published": "2026-12-19T04:45:18+00:00",
-      "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-refuses-wild-card-entry-pg-medical-counselling-candidate-563285",
-      "image": "https://www.livelaw.in/h-upload/2022/06/09/421323-telangana-high-court-09.jpg",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
       "priority": "General"
     },
     {
@@ -6546,669 +7204,6 @@
         "GST"
       ],
       "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "183d3103d9a624c90261",
-      "title": "Candidate Holding National Trade Certificate Cannot Be Disqualified From Public Employment For Not Training At Recognised ITI: J&K&L High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T08:51:24+00:00",
-      "url": "https://www.livelaw.in/high-court/jammu-kashmir/private-candidate-with-valid-national-trade-certificate-cannot-be-disqualified-from-public-employment-for-not-training-at-recognised-iti-jkl-high-court-562624",
-      "image": "https://www.livelaw.in/h-upload/2026/11/13/711391-srinagar.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "1ed5a0ab6c6d0c6ca6ed",
-      "title": "GST Department Can Recover Tax Dues From Electronic Credit Ledger: Chhattisgarh High Court - LiveLawBiz",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-16T08:48:41+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZFNZN3JWSllYd1gwWUg5QXhFZ1E3V1Q2MUdDOFcwaG9feko1MmdIa3ZhNm4wMnhmRndMbzZ2d0R5dGR1bzNNemZzQW5xNjhiSlN1Y3RFc2hRSnBMVW44eHE2VU4zRFkxYThyVlhRQnpCNnFpS3ZsRURYOVI0SmgyRko1OEhZeVNHbmRyWV9PODdfaldWc1ZrcER6VmFkSXB0VHB0eXJwZjBodVFVWnh3c2NsRWdQWHBJdXItMHh0U2J1RGRrbF9BSThWVGlxMjl1SjZTS2xLT1RjaVBPdG1OUUZnT2pXQjluckNVX1d1U0VQZF9EUmZqX0VHOFBKZFdkT3VfSS02eW9IQdIBjwJBVV95cUxPb3ZwWloxcVh6ampkNjBiRVFhcGdSaEU2cF9Xd3JqOXFNNVltUkUtRWlvdTdLUHcxekZHRUNqemJmWkZFdXZnckhuZUFHeEpUbjUzSzFvc0lteDRtTFFWX01aMGkxWXBvb0VDWUZOR1AtRFpwSFBtZzNxTlppX3Y4b2szbHd1YTYwcXhVYlBDZGRvU2xVTFd6a3phcGVJV0NMYk9fNnRyRDlBM3ZscjRSNnlENHdLdmhGb1FHT2xWQUFtOHg2Vk9VNlJiU2hqUUtiVGhyVTA1b1otTjBVbGJzMC0wRDNCdmRzMzZ4RVFEU0VGNjkxRzZfM2V4Zmp1cDh2NlpDdUZ0M1hVTXhCejhr?oc=5",
-      "image": "",
-      "description": "GST Department Can Recover Tax Dues From Electronic Credit Ledger: Chhattisgarh High Court &nbsp;&nbsp; LiveLawBiz",
-      "categories": [
-        "GST",
-        "High Courts"
-      ],
-      "importance_score": 42,
-      "priority": "General"
-    },
-    {
-      "id": "80463a6c1010597b8419",
-      "title": "Karnataka High Court Quashes Lok Adalat Compromise Decree As Same Lawyer Represented Both Sides, Asks BCI To Initiate Enquiry",
-      "source": "LiveLaw",
-      "published": "2026-12-16T08:40:53+00:00",
-      "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-quashes-lok-adalat-compromise-decree-562816",
-      "image": "https://www.livelaw.in/h-upload/2026/09/30/703410-karnataka-hc-justice-m-g-s-kamal.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "082b181aa7d4e4835dd0",
-      "title": "Rural Petrol Pump Dealership | Relaxation In Land Requirement For SC/ST Applicants Is A One-Time Concession: Allahabad High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T08:34:03+00:00",
-      "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-offer-land-oil-company-dealership-amended-guidelines-sc-st-locations-562809",
-      "image": "https://www.livelaw.in/h-upload/2026/12/01/715191-justice-prakash-padia-justice-indrajeet-shukla-allahabad-hc.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "0a28d415536a6fb2878f",
-      "title": "No Birth Record of CJP's Saurav Das Found In Puducherry? | Here's What The Happened Today",
-      "source": "LiveLaw",
-      "published": "2026-12-16T08:31:43+00:00",
-      "url": "https://www.livelaw.in/videos/saurav-das-cjp-cockroach-janta-party-delhi-high-court-passport-legal-news-india-citizenship-562822",
-      "image": "https://www.livelaw.in/h-upload/videothumb/yt_fe6Opsem7Wc.jpg",
-      "description": "",
-      "categories": [
-        "General Legal News"
-      ],
-      "importance_score": 20,
-      "priority": "General"
-    },
-    {
-      "id": "dcc96510c92a0baf3b27",
-      "title": "Telangana Mediation Centre Conducts 40-Hour Mediation Training Programme For 59 Advocates",
-      "source": "LiveLaw",
-      "published": "2026-12-16T08:25:24+00:00",
-      "url": "https://www.livelaw.in/news-updates/telangana-mediation-centre-conducts-40-hour-mediation-training-programme-for-59-advocates-562821",
-      "image": "https://www.livelaw.in/h-upload/2026/12/16/717760-23456.webp",
-      "description": "",
-      "categories": [
-        "General Legal News"
-      ],
-      "importance_score": 20,
-      "priority": "General"
-    },
-    {
-      "id": "7c5c472afe437df9d4d1",
-      "title": "Collective Dismissal Order Can't Dilute Individual Constitutional Protection Available To Govt Employees Under Article 311: Allahabad High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T08:25:20+00:00",
-      "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-collective-order-terminating-medical-officers-individual-constitutional-protection-562788",
-      "image": "https://www.livelaw.in/h-upload/2023/09/06/490972-justice-irshad-ali-allahabad-high-court.webp",
-      "description": "",
-      "categories": [
-        "Constitutional Law",
-        "Service Law",
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "f85b35d27aa86e9ecf71",
-      "title": "NSA | Detenu's Right To Make Representations Subsists Throughout Preventive Detention; No Time Limit Can Be Prescribed: Manipur High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T08:20:21+00:00",
-      "url": "https://www.livelaw.in/high-court/manipur-high-court/nsa-detenus-right-to-make-representations-subsists-throughout-preventive-detention-no-time-limit-can-be-prescribed-manipur-high-court-562812",
-      "image": "https://www.livelaw.in/h-upload/2022/11/06/442766-manipur-high-court-imphal.jpg",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "3f74fd90b48fbdd1935b",
-      "title": "Army Personnel's Mental Stress Cannot By Itself Establish Death By Suicide: MP High Court Directs CBI Probe",
-      "source": "LiveLaw",
-      "published": "2026-12-16T08:10:49+00:00",
-      "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-directs-cbi-probe-into-alleged-suicide-of-indian-army-officer-in-jk-562810",
-      "image": "https://www.livelaw.in/h-upload/2025/11/17/631448-justice-milind-ramesh-phadke-high-court-of-madhya-pradesh-gwalior.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "eeb9349eab3106bd8cc8",
-      "title": "BNSS | Special Executive Magistrate Must Inquire Into Police Allegations Before Imposing Good-Behaviour Bond: Calcutta High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T08:00:41+00:00",
-      "url": "https://www.livelaw.in/high-court/calcutta-high-court/bnss-special-executive-magistrate-must-hold-inquiry-into-police-allegations-before-imposing-good-behaviour-bond-calcutta-high-court-562818",
-      "image": "https://www.livelaw.in/h-upload/2021/09/04/399901-justice-kausik-chanda-and-calcutta-hc.jpg",
-      "description": "",
-      "categories": [
-        "Criminal Law",
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "dbcf24703b42b7bbf561",
-      "title": "Women Can't Be Prosecuted Under Section 354B IPC For Assault With Intent To Disrobe Another Woman: Karnataka High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T07:51:17+00:00",
-      "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-criminal-proceedings-assault-disrobe-woman-initiated-against-women-562803",
-      "image": "https://www.livelaw.in/h-upload/2020/01/24/369465-karnataka-hc-3.jpg",
-      "description": "",
-      "categories": [
-        "Criminal Law",
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "6797de0988b9a895c613",
-      "title": "Right To Privacy | Kerala High Court Seeks State's Response On Transmen's Plea Against Disclosure Of Gender Transition In SSLC Certificates",
-      "source": "LiveLaw",
-      "published": "2026-12-16T07:40:46+00:00",
-      "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-transmen-gender-transition-in-sslc-certificate-562807",
-      "image": "https://www.livelaw.in/h-upload/2026/04/06/666007-transgender-flag-kerala-high-court-llbiz.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "928af213ed88f3e6b02f",
-      "title": "Delhi SIR | Supreme Court Asks ECI To Extend Deadline To Submit Enumeration Forms To December 31, Final Voter Roll By January 31",
-      "source": "LiveLaw",
-      "published": "2026-12-16T07:34:07+00:00",
-      "url": "https://www.livelaw.in/top-stories/delhi-sir-supreme-court-asks-eci-to-extend-deadline-to-submit-enumeration-forms-to-december-31-final-voter-roll-by-january-31-562808",
-      "image": "https://www.livelaw.in/h-upload/2026/10/13/706307-750x450700657-sir-delhi-and-sc-1.webp",
-      "description": "The Court also asked the ECI to make physical enumeration forms available with every BLO.",
-      "categories": [
-        "Supreme Court"
-      ],
-      "importance_score": 45,
-      "priority": "Relevant"
-    },
-    {
-      "id": "e9649513c7681204013e",
-      "title": "Assam Anti-Encroachment Drive: Gauhati High Court Directs Authorities To Individually Decide Claims Of Residents Facing Eviction",
-      "source": "LiveLaw",
-      "published": "2026-12-16T07:20:14+00:00",
-      "url": "https://www.livelaw.in/high-court/gauhati-high-court/assam-anti-encroachment-drive-gauhati-high-court-directs-authorities-to-individually-decide-claims-of-residents-facing-eviction-562795",
-      "image": "https://www.livelaw.in/h-upload/2021/01/07/387098-anti-encroachment-drive-live-law4.jpg",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "024d62cca64916ae60bd",
-      "title": "State GST Raids Nine Locations in Jamnagar Over ₹300 Crore Fake Billing Scam; Political Link Under Scanner - A2Z Taxcorp LLP",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-16T07:16:38+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX3dQX25ERUdFWGdjeEUyM1BkSEV2T25aRWJFYUs1dkRvbDd4WHZSRFhYWEhDRHVTbFJ6OTZpWVZXcTA2VmZ1M291eVYzS2tiRDU2R0thMmtRZnJicUZtNVZBcEplU0ZLaDZxQ253cUFuRWU1OWc3U3hEUVh4TEhoOTdmLTVVRTNrNUVXb1hMZ25uNXluM3lFUlRJaE1HOF9MU3p6SWtnYTk1eld5UlEtNUNGd3ZlSlFhbXBqY2ltZFdjd1VKT2R3MUxCRHNiUWtNVktv?oc=5",
-      "image": "",
-      "description": "State GST Raids Nine Locations in Jamnagar Over ₹300 Crore Fake Billing Scam; Political Link Under Scanner &nbsp;&nbsp; A2Z Taxcorp LLP",
-      "categories": [
-        "GST"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "2b4f6ad6b907ee9f3e1a",
-      "title": "Stray Dog Attack On Retired Judge: Rajasthan High Court Issues Notice To Chief Secretary Following Supreme Court's Directions",
-      "source": "LiveLaw",
-      "published": "2026-12-16T07:10:42+00:00",
-      "url": "https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-issues-notice-chief-secretary-stray-dog-attack-former-hc-judge-562801",
-      "image": "https://www.livelaw.in/h-upload/images/stray-dogs.jpg",
-      "description": "",
-      "categories": [
-        "Supreme Court",
-        "High Courts"
-      ],
-      "importance_score": 57,
-      "priority": "Relevant"
-    },
-    {
-      "id": "0986ed8b9a77502bb9eb",
-      "title": "Karnataka High Court Restores 4-Year Doping Ban On Basketball Player Shashank J Rai; Rejects Defence Of Pork Consumption",
-      "source": "LiveLaw",
-      "published": "2026-12-16T07:00:41+00:00",
-      "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-upholds-ban-imposed-national-basketball-player-562786",
-      "image": "https://www.livelaw.in/h-upload/2026/07/01/683475-chief-justice-vibhu-bakhru-and-justice-ks-hemalekha-karnataka-hc.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "ab040b21cf51e81f9476",
-      "title": "Order Declining Ex-Parte Injunction & Issuing Notice To Opposite Party Neither Appealable Nor Revisable Under CPC: Allahabad High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T07:00:30+00:00",
-      "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-notice-issued-ex-parte-injunction-revision-against-order-notice-not-maintainable-562783",
-      "image": "https://www.livelaw.in/h-upload/2025/12/08/635456-justice-anil-kumar-x-allahabad-high-court-1.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "c5238e05c87abe50ffd7",
-      "title": "'Has Security Become A Status Symbol For Politicians? What About Ordinary Citizens?': Supreme Court On Abhishek Banerjee's Plea",
-      "source": "LiveLaw",
-      "published": "2026-12-16T06:57:19+00:00",
-      "url": "https://www.livelaw.in/top-stories/supreme-court-trinamool-abhishek-banerjee-plea-against-downgrading-of-562796",
-      "image": "https://www.livelaw.in/h-upload/2026/08/25/696107-abhishek-banerjee-and-trinamool-congress-and-sc.webp",
-      "description": "The Court posted the matter for tomorrow seeking the response of the West Bengal Govt.",
-      "categories": [
-        "Supreme Court"
-      ],
-      "importance_score": 45,
-      "priority": "Relevant"
-    },
-    {
-      "id": "a1127bbea36f465457f5",
-      "title": "Allahabad High Court 'Shocked' By ₹700 Monthly Maintenance Award To Wife; Family Court Judge Assures Reasoned Orders In Future",
-      "source": "LiveLaw",
-      "published": "2026-12-16T06:56:47+00:00",
-      "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-700-monthly-maintenance-award-wife-562797",
-      "image": "https://www.livelaw.in/h-upload/2026/12/01/715191-justice-prakash-padia-justice-indrajeet-shukla-allahabad-hc.webp",
-      "description": "HC questioned how anyone could survive on ₹700 a month. It describes the amount as \"very meagre\", approximately ₹23 per day.",
-      "categories": [
-        "Family Law",
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "e2be0e45eff5d1dede78",
-      "title": "Omitted Rule 89(4B) Can’t Be Applied to Pending Refund Proceedings: Bombay High Court Allows Rs. 87.21 Lakh GST Refund - Juris Hour",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-16T06:42:13+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRFV4TTUxMmJpY3Fac3Y3c0o5d0RDWU9SVGV1MEtILXpFdDBUQ0Z0VjhLeWdrYUlnZTc4c0dWR2Q1S2F3NVRXT0NjUDNuRjJnWThYOWJuQW9JTlZvd0gtVDB4VjFvUW1qOUJoQlhLNU9QXzJMS2hwY3EwbTI0UmpkbQ?oc=5",
-      "image": "",
-      "description": "Omitted Rule 89(4B) Can’t Be Applied to Pending Refund Proceedings: Bombay High Court Allows Rs. 87.21 Lakh GST Refund &nbsp;&nbsp; Juris Hour",
-      "categories": [
-        "GST",
-        "High Courts"
-      ],
-      "importance_score": 42,
-      "priority": "General"
-    },
-    {
-      "id": "e11bbc581066c05e8567",
-      "title": "Sabarimala: Kerala High Court Directs Devaswom Board To Provide Additional Off-Road Ambulance, Pushes For Cardiac Care Centre",
-      "source": "LiveLaw",
-      "published": "2026-12-16T06:40:38+00:00",
-      "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-travancore-devaswom-board-ambulance-pandithavalam-cardiac-care-centre-562778",
-      "image": "https://www.livelaw.in/h-upload/2024/02/27/524817-sabarimala-and-kerala-hc.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "47968f39b24e53875d41",
-      "title": "Perjury Action Can Be Deferred Where Alleged Falsehood Rests On Disputed Facts Pending Adjudication: Allahabad High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T06:31:45+00:00",
-      "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-perjury-action-deferred-alleged-falsehood-rests-disputed-facts-562766",
-      "image": "https://www.livelaw.in/h-upload/2026/11/01/709291-allahabad-high-court-prayagraj-2.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "1966edac7a404a939105",
-      "title": "The Innovation Brief, National Law University Delhi Invites Submissions on “Protection of Traditional Knowledge in the Digital Age”; Last Date: January 15",
-      "source": "LiveLaw",
-      "published": "2026-12-16T06:31:32+00:00",
-      "url": "https://www.livelaw.in/lawschool/call-for-papers/innovation-brief-national-law-university-delhi-invites-submissions-562782",
-      "image": "https://www.livelaw.in/h-upload/2026/12/15/717604-75345678777.webp",
-      "description": "",
-      "categories": [
-        "General Legal News"
-      ],
-      "importance_score": 20,
-      "priority": "General"
-    },
-    {
-      "id": "e062bfea97528c95b3d2",
-      "title": "Delhi High Court Declines To Order Z Security For MP Pappu Yadav, Asks Centre To Consider Plea",
-      "source": "LiveLaw",
-      "published": "2026-12-16T06:27:03+00:00",
-      "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-declines-to-order-z-security-for-mp-pappu-yadav-asks-centre-to-consider-plea-562781",
-      "image": "https://www.livelaw.in/h-upload/2026/12/16/717741-delhi-hc-mp-pappu-yadav.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "ef9dfa8a320d2eb195de",
-      "title": "Supreme Court Dismisses Fresh Challenge To 42nd Amendment Inserting 'Secular' & 'Socialist' In Constitution's Preamble",
-      "source": "LiveLaw",
-      "published": "2026-12-16T06:25:35+00:00",
-      "url": "https://www.livelaw.in/top-stories/supreme-court-dismisses-fresh-challenge-to-42nd-amendment-inserting-secular-socialist-in-constitutions-preamble-562779",
-      "image": "https://www.livelaw.in/h-upload/2024/07/10/548886-preamble.webp",
-      "description": "The Court noted that a similar challenge was earlier dismissed.",
-      "categories": [
-        "Constitutional Law",
-        "Supreme Court"
-      ],
-      "importance_score": 45,
-      "priority": "Relevant"
-    },
-    {
-      "id": "3284b346edf345196eda",
-      "title": "Himachal Pradesh High Court Quashes GST S. 74 Notice for Failure to Establish Fraud or Suppression of Facts - Juris Hour",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-16T06:25:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tS1lwcC1DcjVXQW5VN3lLaEdJSzBFdUZiX0w2OXJqd1RMSk1Db1YwWFlrNW5PVE9CWGhrWS1GSVN5dk5XOGlYdDByS3p3bUFJRjEyeWRoR19Iam1PYWlHNk5DRW1ZcnM0OF8wa2dyS2d4anRRSU5hcEVzWFA?oc=5",
-      "image": "",
-      "description": "Himachal Pradesh High Court Quashes GST S. 74 Notice for Failure to Establish Fraud or Suppression of Facts &nbsp;&nbsp; Juris Hour",
-      "categories": [
-        "GST",
-        "High Courts"
-      ],
-      "importance_score": 42,
-      "priority": "General"
-    },
-    {
-      "id": "bd1f2cc8e8e393a368ab",
-      "title": "Section 47 BNSS | Grounds Of Arrest Must Be Communicated By Arresting Officer, Not Necessarily Investigating Officer: Allahabad High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T06:22:05+00:00",
-      "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-up-public-examination-act-arrest-grounds-communicated-officer-making-arrest-562765",
-      "image": "https://www.livelaw.in/h-upload/2026/04/08/666436-justice-rajnish-kumar-and-justice-zafeer-ahmad-lucknow-bench.webp",
-      "description": "",
-      "categories": [
-        "Criminal Law",
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "66205fa5e49941909a43",
-      "title": "Invalidity Of One Ground Does Not Vitiate Entire Preventive Detention Order If Other Grounds Independently Sustain It: J&K&L High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T06:20:36+00:00",
-      "url": "https://www.livelaw.in/high-court/jammu-kashmir/severability-of-grounds-under-section-10-a-psa-invalidity-of-one-ground-does-not-vitiate-detention-if-remaining-grounds-independently-sustain-order-jkl-high-court-562634",
-      "image": "https://www.livelaw.in/h-upload/2026/12/10/716873-chief-justice-pushpendra-singh-bhatipng-22.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "53a3f6d0416200c7657f",
-      "title": "Delhi High Court Issues Notice On Plea For Criminal Contempt Against CJP's Ratna Singh Over Posts Questioning Judge's Independence",
-      "source": "LiveLaw",
-      "published": "2026-12-16T06:17:43+00:00",
-      "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-issues-notice-on-plea-for-criminal-contempt-against-cjps-ratna-singh-over-posts-questioning-judges-independence-562774",
-      "image": "https://www.livelaw.in/h-upload/2026/12/16/717723-delhi-hc-ratna-singh.webp",
-      "description": "",
-      "categories": [
-        "Criminal Law",
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "edce8337c448a6154d7a",
-      "title": "UP Zamindari Abolition Act | Right To File Second Appeal Not Confined To Party Which Filed First Appeal: Allahabad High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T06:09:01+00:00",
-      "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-right-second-appeal-confined-party-filed-first-appeal-562762",
-      "image": "https://www.livelaw.in/h-upload/2026/09/03/697953-justice-arun-kumar-allahabad-high-court.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "8a6673b9d8d4bbebb5dc",
-      "title": "Court Can't Decree A Suit As A Formality Solely Because Proceedings Are Ex Parte: Allahabad High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T06:08:45+00:00",
-      "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-court-decree-suit-formality-merely-ex-parte-562757",
-      "image": "https://www.livelaw.in/h-upload/2026/12/01/715191-justice-prakash-padia-justice-indrajeet-shukla-allahabad-hc.webp",
-      "description": "Even with zero cross-examination or defense, a Court cannot automatically grant a decree merely as a formality.",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "7d520a049506866c3f80",
-      "title": "'Summary Means Expeditious Not Superficial': Rajasthan High Court Says Tribunal Can't Deny Cross-Examination Where Facts Are Disputed",
-      "source": "LiveLaw",
-      "published": "2026-12-16T06:01:03+00:00",
-      "url": "https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-tribunal-deny-cross-examination-service-disputes-562759",
-      "image": "https://www.livelaw.in/h-upload/2023/05/28/474032-justice-anoop-kumar-dhand.webp",
-      "description": "",
-      "categories": [
-        "High Courts",
-        "Tribunals"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "58105400edeaf469648b",
-      "title": "Supreme Court Declines Urgent Listing Of Sukesh Chandrashekhar's Plea To Stall Release Of Netflix Documentary",
-      "source": "LiveLaw",
-      "published": "2026-12-16T05:54:30+00:00",
-      "url": "https://www.livelaw.in/top-stories/supreme-court-declines-urgent-listing-of-sukesh-chandrashekhars-plea-to-stall-release-of-netflix-documentary-562776",
-      "image": "https://www.livelaw.in/h-upload/2026/11/02/709365-conman-sukesh-chandrashekhar-and-sc.webp",
-      "description": "",
-      "categories": [
-        "Supreme Court"
-      ],
-      "importance_score": 45,
-      "priority": "Relevant"
-    },
-    {
-      "id": "112fee78f6e74c75513c",
-      "title": "No Birth Record Of CJP's Saurav Das Found In Puducherry, Parentage Details Inconsistent: Passport Office Tells Delhi High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T05:46:47+00:00",
-      "url": "https://www.livelaw.in/high-court/delhi-high-court/no-birth-record-of-cjps-saurav-das-found-in-puducherry-parentage-details-inconsistent-passport-office-tells-delhi-high-court-562772",
-      "image": "https://www.livelaw.in/h-upload/2026/11/25/714169-delhi-hc-with-saurav-da.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "70d714ba2aeca4d11e0b",
-      "title": "TET Not Mandatory For Special Educators With RCI Qualifications : Supreme Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T05:41:56+00:00",
-      "url": "https://www.livelaw.in/top-stories/tet-not-mandatory-for-special-educators-with-rci-qualifications-supreme-court-562771",
-      "image": "https://www.livelaw.in/h-upload/2024/04/08/532812-classroom-sc.webp",
-      "description": "",
-      "categories": [
-        "Supreme Court"
-      ],
-      "importance_score": 45,
-      "priority": "Relevant"
-    },
-    {
-      "id": "00890d3f625f0b48062d",
-      "title": "Gossip Silently Kills Reputation: Karnataka High Court Refuses To Stay Suspension Of Cops Accused Of Branding Senior Officer 'Corrupt'",
-      "source": "LiveLaw",
-      "published": "2026-12-16T05:41:01+00:00",
-      "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-refuses-stay-constables-suspension-gossiping-about-senior-562760",
-      "image": "https://www.livelaw.in/h-upload/2019/01/20/dharwad-bench-karnataka-high.jpg",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "4bba07b0d3a21f228369",
-      "title": "GST Dept. Failed to Prove Non-Receipt of Goods: GSTAT Orders Refund of Rs. 10 Lakh Deposit - Juris Hour",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-16T05:35:17+00:00",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83V2pTVlZscUtZTWRoQUl1eGRwSWlXYXlIbExPWFZRXzlrVGJvR3FIc3F6cEhVal9qbFNraHlJcVhGekhOQ1ZqZU1SLS1MWFZkNU9YQk1HLWprSG43V1JwdUNHNk9YX2dWZ1VnOTF3T21aN0x1bk05Rw?oc=5",
-      "image": "",
-      "description": "GST Dept. Failed to Prove Non-Receipt of Goods: GSTAT Orders Refund of Rs. 10 Lakh Deposit &nbsp;&nbsp; Juris Hour",
-      "categories": [
-        "GST",
-        "Tribunals"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "38c0bd1203d498049b2a",
-      "title": "Contractor Must Exhaust Pre-Arbitral Steps Before Seeking Arbitration: Delhi High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T05:33:11+00:00",
-      "url": "https://www.livelaw.in/law-firms/litigation/contractor-must-exhaust-pre-arbitral-steps-before-seeking-arbitration-delhi-high-court-562769",
-      "image": "https://www.livelaw.in/h-upload/2026/12/15/717601-35q454.webp",
-      "description": "",
-      "categories": [
-        "Arbitration",
-        "High Courts"
-      ],
-      "importance_score": 42,
-      "priority": "General"
-    },
-    {
-      "id": "5e2b7f1f39114028acab",
-      "title": "Case That India Forgot",
-      "source": "LiveLaw",
-      "published": "2026-12-16T05:30:59+00:00",
-      "url": "https://www.livelaw.in/articles/case-that-india-forgot-562468",
-      "image": "https://www.livelaw.in/h-upload/2025/08/21/616582-indian-constitution.webp",
-      "description": "",
-      "categories": [
-        "General Legal News"
-      ],
-      "importance_score": 20,
-      "priority": "General"
-    },
-    {
-      "id": "ed1190ae308aded297d8",
-      "title": "Madras High Court Grants Bail To TVK MLA In Sexual Harassment Case, Asks Him To Stay Out Of Constituency For 8 Weeks",
-      "source": "LiveLaw",
-      "published": "2026-12-16T05:30:42+00:00",
-      "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-tvk-mla-sexual-harassment-case-bail-granted-562768",
-      "image": "https://www.livelaw.in/h-upload/2023/03/03/461808-madras-high-court-04.webp",
-      "description": "",
-      "categories": [
-        "Criminal Law",
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "25398a230d002ea60f0e",
-      "title": "Actual Sale Not Necessary To Establish Territorial Jurisdiction In Online Trademark Infringement Suits: Delhi High Court Full Bench",
-      "source": "LiveLaw",
-      "published": "2026-12-16T05:19:25+00:00",
-      "url": "https://www.livelaw.in/high-court/delhi-high-court/actual-sale-not-necessary-to-establish-territorial-jurisdiction-in-online-trademark-infringement-suits-delhi-high-court-full-bench-562764",
-      "image": "https://www.livelaw.in/h-upload/2026/12/16/717717-delhi-hc-justice-c-hari-shankar-justice-jyoti-singh-and-justice-vinod-kumar.webp",
-      "description": "",
-      "categories": [
-        "Intellectual Property",
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "ba3695776e9d0a9d4d0b",
-      "title": "Plea In Supreme Court Seeks Verification Of 80 Lakh Suspected Duplicate Entries In Uttar Pradesh Draft Voter List",
-      "source": "LiveLaw",
-      "published": "2026-12-16T05:17:54+00:00",
-      "url": "https://www.livelaw.in/top-stories/plea-in-supreme-court-seeks-verification-of-80-lakh-suspected-duplicate-entries-in-uttar-pradesh-draft-voter-list-562763",
-      "image": "https://www.livelaw.in/h-upload/2026/07/30/690446-750x450513389-election-commission-of-india-eci-and-sc.webp",
-      "description": "The petitioner seeks directions to the ECI to remove confirmed surplus registrations after following due process and submit a constituency-wise report detailing the action taken.",
-      "categories": [
-        "Supreme Court"
-      ],
-      "importance_score": 45,
-      "priority": "Relevant"
-    },
-    {
-      "id": "cc45b1df5af5eaa0f9df",
-      "title": "Pre-Litigation Conciliation Proceedings Before Lok Adalat Can't Be Transferred To Family Court: Allahabad High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-16T05:12:54+00:00",
-      "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-prelitigation-conciliation-case-lok-adalat-transferred-family-court-562751",
-      "image": "https://www.livelaw.in/h-upload/2021/09/24/401280-justice-yogendra-kumar-srivastava-allahabad-hc.jpg",
-      "description": "",
-      "categories": [
-        "Family Law",
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "901dabf3dfcfb51d993a",
-      "title": "No Fraud or Suppression Where Credit Was Reversed Before SCN: GSTAT Quashes Rs. 63.25 Lakh Penalty on Transitional ITC - Juris Hour",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-16T05:12:30+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV2lLdEc2TGl0aTdYVDBXRHlBdTBIZHVmeV9XYUxUWERJX2dYZGwtZllVbVl3YTIzcDd1YWc2QkNkNmJxaHFya0NsRndaR3NTQzdXM082R3p1dTFkckctVDREazNJQlNJdnRXR2F0c1pxd0FxN05rNy1xazRPalBvdkt3?oc=5",
-      "image": "",
-      "description": "No Fraud or Suppression Where Credit Was Reversed Before SCN: GSTAT Quashes Rs. 63.25 Lakh Penalty on Transitional ITC &nbsp;&nbsp; Juris Hour",
-      "categories": [
-        "GST",
-        "Tribunals"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "a27b03fda269ea9f1e78",
-      "title": "Rajasthan High Court Dismisses Officer's Plea Against Ex-Parte Inquiry Into Deficiencies In Construction Of Its Building",
-      "source": "LiveLaw",
-      "published": "2026-12-16T05:10:57+00:00",
-      "url": "https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-challenge-disciplinary-inquiry-report-premature-disciplinary-authority-562756",
-      "image": "https://www.livelaw.in/h-upload/2025/08/20/616329-justice-kuldeep-mathur.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
       "priority": "General"
     }
   ]
