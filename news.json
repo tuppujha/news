@@ -1,9 +1,52 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-20T13:28:53.628582+00:00",
+  "last_updated": "2026-12-20T18:32:33.027319+00:00",
   "article_count": 500,
   "sources_checked": 3,
   "articles": [
+    {
+      "id": "2b621d2a288834589101",
+      "title": "When Digital Evidence Becomes Resource Problem",
+      "source": "LiveLaw",
+      "published": "2026-12-20T14:30:32+00:00",
+      "url": "https://www.livelaw.in/lawschool/articles/digital-evidence-becomes-resource-problem-563240",
+      "image": "https://www.livelaw.in/h-upload/2026/01/15/647041-digital-evidence.webp",
+      "description": "",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "f21ce253db8e156bc328",
+      "title": "MPSLSA Conducts 40-Hour Mediation Training Programme For Advocates In Jabalpur And Indore",
+      "source": "LiveLaw",
+      "published": "2026-12-20T14:11:36+00:00",
+      "url": "https://www.livelaw.in/news-updates/mpslsa-conducts-40-hour-mediation-training-programme-advocates-jabalpur-indore-563428",
+      "image": "https://www.livelaw.in/h-upload/2026/12/19/718445-345678.webp",
+      "description": "",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "e783acd07990381dcf47",
+      "title": "CLAT UG 2027: Plea In Jharkhand High Court Challenges Final Answer Key, Seeks Fresh Evaluation",
+      "source": "LiveLaw",
+      "published": "2026-12-20T13:51:26+00:00",
+      "url": "https://www.livelaw.in/high-court/jharkhand-high-court/clat-ug-2027-plea-in-jharkhand-high-court-challenges-final-answer-key-seeks-fresh-evaluation-563424",
+      "image": "https://www.livelaw.in/h-upload/2020/12/27/386460-clat-2021.jpg",
+      "description": "",
+      "categories": [
+        "High Courts",
+        "Jharkhand"
+      ],
+      "importance_score": 52,
+      "priority": "Relevant"
+    },
     {
       "id": "d1e7136d4a81765483e3",
       "title": "LiveLaw Gauhati High Court Monthly Digest: November 2026",
@@ -58,20 +101,6 @@
         "High Courts"
       ],
       "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "ca9f3066328cd1a656c4",
-      "title": "Sitharaman To Introduce Three Bills To Amend GST Laws In Lok Sabha - BW Businessworld",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-20T10:30:05+00:00",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0RWTHZUSTNTVnE1dUYzbzVBUVRGZmpIMXROdUtEQ3N4ZTMwN3pqYXpjNl94MjNtZXBkVUJxUHAtcHhYYVJuZ1l0OVBCelBIOC1rUjBhdTEza0REdFdPckc4ZldGWHVyeGFWaC02dVFheWNSS1VGem8tVEZLb2NzM3Q0c3ZIMDk5NEVuZkRGOTgyYjdXa1lnbkFrMzBqMEJuaEVVZU14V2tKYjJSVVVV?oc=5",
-      "image": "",
-      "description": "Sitharaman To Introduce Three Bills To Amend GST Laws In Lok Sabha &nbsp;&nbsp; BW Businessworld",
-      "categories": [
-        "GST"
-      ],
-      "importance_score": 30,
       "priority": "General"
     },
     {
@@ -405,6 +434,20 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR25nVW5wV2RTUUNxQXRtekpWN0k4d3lwZ3gxZTUySnd5cjEyR29NeXJjMmxtLUZuS3ZFdkJ4UG1kRm1ocW1FUkd1NERQRzlDOW1YbDV3dWUzcGJDVWwzTkxsaU1WVHE1YlRaOHFXZjFESnJWOENLZ096RDRXOVNOWmFmRmNIVGxkaEtHTFpyRk5OVUIzRURPQXFaRE5xR3JGVkVSYXlKaDdzZw?oc=5",
       "image": "",
       "description": "Three GST reform bills to be introduced in Lok Sabha on Monday &nbsp;&nbsp; https://www.indiagazette.com/",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "ca9f3066328cd1a656c4",
+      "title": "Sitharaman To Introduce Three Bills To Amend GST Laws In Lok Sabha - BW Businessworld",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-20T02:30:05+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0RWTHZUSTNTVnE1dUYzbzVBUVRGZmpIMXROdUtEQ3N4ZTMwN3pqYXpjNl94MjNtZXBkVUJxUHAtcHhYYVJuZ1l0OVBCelBIOC1rUjBhdTEza0REdFdPckc4ZldGWHVyeGFWaC02dVFheWNSS1VGem8tVEZLb2NzM3Q0c3ZIMDk5NEVuZkRGOTgyYjdXa1lnbkFrMzBqMEJuaEVVZU14V2tKYjJSVVVV?oc=5",
+      "image": "",
+      "description": "Sitharaman To Introduce Three Bills To Amend GST Laws In Lok Sabha &nbsp;&nbsp; BW Businessworld",
       "categories": [
         "GST"
       ],
@@ -2301,6 +2344,20 @@
       ],
       "importance_score": 45,
       "priority": "Relevant"
+    },
+    {
+      "id": "93bdbaf9368c58365c86",
+      "title": "Paytm GST Demand Stayed: Rs 703.66 Cr Order, Stock Impact - Univest",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-18T12:02:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQk5MZld5bUZROGtPOWM4c3FORWZBcjVMQmdHZ29kMy1kRWw3Rmd1Q1A3OGF0ZWRIbTlQRkIyM0F4ZnN2eHQ1TFZCRVl1LVdKVU9jOVZpRC1XNUpSTHlZRFlrVlR0RXFSYWc0ek9fUDVjR1JiWHZQWHpwNjhLSEE0TzJFZUg0eFBlWTlpRzE0NUtxeXNkSmgxOTVKRVI1andmVWZKX0VB?oc=5",
+      "image": "",
+      "description": "Paytm GST Demand Stayed: Rs 703.66 Cr Order, Stock Impact &nbsp;&nbsp; Univest",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
     },
     {
       "id": "637bcc518502a0ef0fb8",
@@ -4247,6 +4304,20 @@
       ],
       "importance_score": 60,
       "priority": "Relevant"
+    },
+    {
+      "id": "18098c81d103aef4dea3",
+      "title": "One 97 Communications Joint Venture Secures Stay On ₹703.66 Crore GST Demand - Sahi",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-17T15:24:53+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXViemNqaTlMam9yTWliMGMybU0ydVNySmZmQ1hFcFFrak05Q1lwQ3gxYk53TktHSm9YdEhqZXhZNWR2UWE3UTNKRmZnaWttdncxaWhzNXd4WEJhbmd3THI0bWJSTHpfWUMzWGFsU2VVMTFLWFhiYVZ4ZVRNSUExX1dsYTVMN3FxZVBTWXRjUzVKeGN6enZTd2szakZUdmhuZ0gw?oc=5",
+      "image": "",
+      "description": "One 97 Communications Joint Venture Secures Stay On ₹703.66 Crore GST Demand &nbsp;&nbsp; Sahi",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
     },
     {
       "id": "e358b8aadf29009924b6",
@@ -7126,78 +7197,6 @@
         "GST"
       ],
       "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "507d2246b4cfeb4da345",
-      "title": "The Kapila & Nirmal Hingorani Foundation Invites Applications For Pegasus Scholarship 2027; Last Date February 15",
-      "source": "LiveLaw",
-      "published": "2026-12-16T16:26:55+00:00",
-      "url": "https://www.livelaw.in/lawschool/scholarshipsfellowships/kapila-nirmal-hingorani-foundation-invites-applications-pegasus-scholarship-562899",
-      "image": "https://www.livelaw.in/h-upload/2026/12/14/717332-5434567.webp",
-      "description": "",
-      "categories": [
-        "General Legal News"
-      ],
-      "importance_score": 20,
-      "priority": "General"
-    },
-    {
-      "id": "b4c0e51f4e469f0b763a",
-      "title": "'Not Fit To Sit In Family Court Even For A Day': Supreme Court Criticises Judge For 'Nasty Remarks' On Wife's 'Pious Duties'",
-      "source": "LiveLaw",
-      "published": "2026-12-16T15:22:57+00:00",
-      "url": "https://www.livelaw.in/top-stories/not-fit-to-sit-in-family-court-even-for-a-day-supreme-court-criticises-judge-for-nasty-remarks-on-wifes-pious-duties-562813",
-      "image": "https://www.livelaw.in/h-upload/2026/08/03/691160-750x450660429-750x450559989-child-custody-sc.webp",
-      "description": "",
-      "categories": [
-        "Family Law",
-        "Supreme Court"
-      ],
-      "importance_score": 45,
-      "priority": "Relevant"
-    },
-    {
-      "id": "12c22eb2179a1bc3502b",
-      "title": "Unsigned GST Notices and Orders: Validity Under Rule 26(3) and High Court Rulings - TaxGuru",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-16T15:13:44+00:00",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVkxZNlAwTk1CRzlaRHkzS0tudHYtTEEzS0k1RTdnSk16Z0VRVl9wSGd6aGl4TXNrNVFlYUtObWpPRDVQbzFqZ0wtNjlrQXphWC1YUTJKQ011RWoxOXFqS21KUkFjWTlKNzJOVmlDTUVjOTcydjhxcFdsSjkxZ29PMklCc0VmdXhOZ0NCWm9lMW9nRFotb3lEbEtiMXlJTjRVOGNkZHRWZ2dONUJhN3h3Qg?oc=5",
-      "image": "",
-      "description": "Unsigned GST Notices and Orders: Validity Under Rule 26(3) and High Court Rulings &nbsp;&nbsp; TaxGuru",
-      "categories": [
-        "GST",
-        "High Courts"
-      ],
-      "importance_score": 42,
-      "priority": "General"
-    },
-    {
-      "id": "a31a26c5a2f1ea906aab",
-      "title": "LATEST CASE LAWS UNDER GST – 16.12.2026 – A2Z TAXCORP LLP - A2Z Taxcorp LLP",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-16T14:33:42+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOFNjdEh0R0JXUlJ1MzNSaU5uNDRRSXRrQXJRd1ljY2VZSWRqaERVNV9KWl9GbXhER2EtU1VSYlRBbGdja3FjdTdSR0J2czVTblh6RV9kdEgwMDl2c1JxR01GOGtuREwwQTNxREM5TndtbGpUSWpQa0hyN0VjQWRGLTRaTQ?oc=5",
-      "image": "",
-      "description": "LATEST CASE LAWS UNDER GST – 16.12.2026 – A2Z TAXCORP LLP &nbsp;&nbsp; A2Z Taxcorp LLP",
-      "categories": [
-        "GST"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "040596f9647cef376c04",
-      "title": "Difference In Bharatiya Nyaya Sanhita's “Life Imprisonment” Punishment",
-      "source": "LiveLaw",
-      "published": "2026-12-16T14:31:05+00:00",
-      "url": "https://www.livelaw.in/lawschool/articles/difference-bharatiya-nyaya-sanhita-life-imprisonment-punishment-562660",
-      "image": "https://www.livelaw.in/h-upload/2024/02/14/522321-life-imprisonment.webp",
-      "description": "",
-      "categories": [
-        "General Legal News"
-      ],
-      "importance_score": 20,
       "priority": "General"
     }
   ]
