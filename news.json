@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-25T20:36:58.055868+00:00",
+  "last_updated": "2026-12-26T01:16:32.710597+00:00",
   "article_count": 500,
   "sources_checked": 3,
   "articles": [
@@ -17,6 +17,20 @@
         "High Courts"
       ],
       "importance_score": 42,
+      "priority": "General"
+    },
+    {
+      "id": "810192ec9c466a27c99d",
+      "title": "GST: Refund cannot be denied under omitted Rule 96(10) of CGST Rules, Revenue appeal dismissed - Karnataka HC - CAclubindia",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-25T18:38:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTjkxRGxaaG9wR05MMVNjakpqNFlRS3k5ME13WUtfOXhDT2Q2V2tJYTgxUmthTS1aUHlGUmFDTzlZNl9UbFFkcVBVT1VaX3lNQ09zWjhjQmc1ZkRZdU8wb3BqZzlNQXRkVC1KdEFpMXJic29uTWJMVVZoQkxZbF94TVVMU3Z1dlNLZXJQVTBkZU51Ni16QzIzXzRZUlY5Y3RIeDYzQ1VmVXRIMFVIcUg5T2UxcWlMLWpZcF9tcWlvSGJvc1M4d1VzaVBPWWE2X211MTR6a2tmbkJBVmNaMTJGNGJMWjdITWM?oc=5",
+      "image": "",
+      "description": "GST: Refund cannot be denied under omitted Rule 96(10) of CGST Rules, Revenue appeal dismissed - Karnataka HC &nbsp;&nbsp; CAclubindia",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
       "priority": "General"
     },
     {
@@ -78,12 +92,12 @@
     },
     {
       "id": "e93c8dfda6d016e00827",
-      "title": "GST: Input tax credit allowed for late returns filed before 30 November 2021 under section 16(5), adjudication order quashed - Karnataka HC - CAclubindia",
+      "title": "Karnataka HC: ITC Allowed for Late GST Returns Filed by Nov 2021 - CAclubindia",
       "source": "GST Legal & Regulatory News (Google News RSS)",
       "published": "2026-12-25T17:37:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQUC1HdTFjbktLR1JvQUlvc0ZraUNONUFrb2FkVGczRWFuckZpaHh5RkVCSGc3V04yd1MtODZQaTFReThSYWRxMUlNYjdEMHBpSnlwZWxCdW5jNDZvaUo4a1hsOXgzSWJMZDZGYk9KNk9qRlc5bXNYdm5GcjNIQ2xJNjJDRXF2MDQ1SnBHdU12UTRlWTVpcE9qUVNER2YweTJ3YVQ1ZzdtVmRIa1J0NHZXVDlfSzVMWXJVNVU1SUtad21jaVRldWpvY1M4S1RyYy1iM0oyek5faDZGTjF0ZEtDdm1FVUVwNHhiUEZ3Q0N4RFpfRmViWHhfdTFjbHlhS0NNMHFOd2lFbUJCOV9kNWNn?oc=5",
       "image": "",
-      "description": "GST: Input tax credit allowed for late returns filed before 30 November 2021 under section 16(5), adjudication order quashed - Karnataka HC &nbsp;&nbsp; CAclubindia",
+      "description": "Karnataka HC: ITC Allowed for Late GST Returns Filed by Nov 2021 &nbsp;&nbsp; CAclubindia",
       "categories": [
         "GST"
       ],
@@ -187,6 +201,20 @@
       "categories": [
         "GST",
         "Constitutional Law"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "936a7ec4a795af5a1fcd",
+      "title": "GST: Appeal cannot be rejected for non-furnishing of certified copy under Rule 108(3), appeal restored - Karnataka HC - CAclubindia",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-25T14:39:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORGktdE1DNFpyVFdpa1VFVlVnVWJNd0M5Zk94YW9UTHcyeHo4VEVKaVVDcDZqYW1ibUY0OE5hNnZlTGlEZWdLTm1tYVUxdXFFR2pXdWtTU085dGw1elM3enV6V1drVVRGa2NDMWVUeS1xNVM0M09rQ09xZEE4TUwzeE5vT0lnYnRackVYS29ILWc4Q2RMRzhEaXI5UG9zY2xBQzBOVWtLWkp0aElTZ3dnU0hnTkZQcE00em9KOHJEREpSemo1aDVxMjhFNEVNNkVZbjdJSTdNOTZPaHFIR3hLR24zRWFpY0lyblZ6dEk1Y2Rjdw?oc=5",
+      "image": "",
+      "description": "GST: Appeal cannot be rejected for non-furnishing of certified copy under Rule 108(3), appeal restored - Karnataka HC &nbsp;&nbsp; CAclubindia",
+      "categories": [
+        "GST"
       ],
       "importance_score": 30,
       "priority": "General"
@@ -2417,6 +2445,20 @@
       "categories": [
         "GST",
         "Tribunals"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "7f1bf0a85d674a0d1b6e",
+      "title": "Have GST Reforms Really Made Doing Business Easier in India? - CAclubindia",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-24T07:12:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeGdmN1Q0RVJkbGVOR3JFd3EtMFlncTJTTm9uZ19md3BENVlnWnBKZHpSMnpWam1mbXgxbHBUYXdwMkI4a0dqeTV0M09sVFVYQjBRN3lWeURicUZzdXhraFFXVWtwVTdRSEh5bkRlVVVTWmdGVHQyVDJGaW5KZk9veDMtdmNxWDhlSE9yOHN3U18wQXRjbU1wblZ1WDEyMm1QdGwzdnBINEgxTjg?oc=5",
+      "image": "",
+      "description": "Have GST Reforms Really Made Doing Business Easier in India? &nbsp;&nbsp; CAclubindia",
+      "categories": [
+        "GST"
       ],
       "importance_score": 30,
       "priority": "General"
@@ -7116,49 +7158,6 @@
         "Tribunals"
       ],
       "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "1962906a410bedbfbf07",
-      "title": "Transportation Services By Individual Truck Owners Without Issuance Of Consignment Notes Can’t Be Treated As GTA Services For Imposing GST Under RCM: GSTAT - Juris Hour",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-22T04:31:03+00:00",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUmFwVl9IVlRmU291Z1h1VXJCZ01qSzNQVHdFWEJXeWNvd1BRWGFpSm1fdHkxRkp6Z0xKSGFud2lMYWhMTGtXajFkQWQtUjBEdGJfNW9JQllwRmFnOHZNTEtSclpxaEhLMUpJTjdyS0ZWTkVnVkRZb3RZUnF6aFg4emtJSkNfVFpDcWlFU0dXZ0xZaHk3UUM4ZldGVE05QVhTRl9OSU1RUE94OEw4TUtST1V2V0lkZ0k?oc=5",
-      "image": "",
-      "description": "Transportation Services By Individual Truck Owners Without Issuance Of Consignment Notes Can’t Be Treated As GTA Services For Imposing GST Under RCM: GSTAT &nbsp;&nbsp; Juris Hour",
-      "categories": [
-        "GST",
-        "Tribunals"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "9fa3c75c2de2328149a5",
-      "title": "When Scripture Enters Sentence: Religion, Neutrality And Gujarat Cow Slaughter Verdict",
-      "source": "LiveLaw",
-      "published": "2026-12-22T04:30:18+00:00",
-      "url": "https://www.livelaw.in/articles/when-scripture-enters-sentence-religion-neutrality-gujarat-cow-slaughter-verdict-563576",
-      "image": "https://www.livelaw.in/h-upload/2020/10/26/383443-cow-slaughter.jpg",
-      "description": "",
-      "categories": [
-        "General Legal News"
-      ],
-      "importance_score": 20,
-      "priority": "General"
-    },
-    {
-      "id": "9739e37ef5342d3e9865",
-      "title": "Gauhati High Court Directs Mizoram Govt To Pay ₹10 Lakh Compensation To Woman For Mob Violence Triggered By Police Press Release",
-      "source": "LiveLaw",
-      "published": "2026-12-22T04:28:20+00:00",
-      "url": "https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-directs-mizoram-govt-to-pay-10-lakh-compensation-to-woman-for-mob-violence-triggered-by-police-press-release-563586",
-      "image": "https://www.livelaw.in/h-upload/2026/04/21/669110-gauhati-high-court.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
       "priority": "General"
     }
   ]
