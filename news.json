@@ -1,9 +1,23 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-26T19:27:12.831212+00:00",
+  "last_updated": "2026-12-26T23:43:59.090076+00:00",
   "article_count": 500,
   "sources_checked": 3,
   "articles": [
+    {
+      "id": "2dc75eb813d06f30abd0",
+      "title": "GST: Appellate Authority cannot remand the matter under Section 107(11) CGST Act; remand order set aside - P&H HC - CAclubindia",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-26T19:37:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN1daazZsMUdKSzRHVV9TN3p6c2Z3V2RCSnYwRjdLWTdTd0QtTXFNU1NENnNVME5zdTVaNDFTY25wRUVzLVNpVUJnb0t2Vncya2NEczctYWRoVEZTUl9vaGk2ZGhUcS11RW9kbjZzT1JsSi01ME9fQTg1TTBldWpUTTZiMGM0dlNBUDVFQ2tiRTNBS0xScnY1OW5ENTVxcENJQ096UFZYVmZnYlduaW91c1owTDJRcW5OSDd6LVBCMG1hcFBjTlk2ZEY1dU9YOHp3TTNxblNOTzhFWURlSU9JUHRxdTN6RkxERzJWMg?oc=5",
+      "image": "",
+      "description": "GST: Appellate Authority cannot remand the matter under Section 107(11) CGST Act; remand order set aside - P&amp;H HC &nbsp;&nbsp; CAclubindia",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
     {
       "id": "fd5b27a0c47525a3d90f",
       "title": "#TheLawChallenge : A Weekly Quiz For The Legally Curious By LiveLaw & QShala, Attractive Prizes For Winners",
@@ -30,6 +44,20 @@
         "High Courts"
       ],
       "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "3942922a752fa7c9b942",
+      "title": "GST Adjudication Order Quashed for Breach of Natural Justice - CAclubindia",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-26T14:37:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUENtaW9HeWhER2FwR1pFYlBWdUhNSkh0WFc5YnNJbG45UW55WVhwaU1xWFhkaWtuT3lfNFNFRGp4MVNHajFRQ1F0QTZNXy1XZDRNdEprd0RubkF4QVc5YS1JQVhUYW9RRXFUam5lemlFNURmcHY1bWI0UlBieHdabFlkNkdrUmZBN1dzT003WUVZVGRXTG9ad01oWHVEM2wyNEFfY0wyTnFodVE0c1hobnhCa2wzUXZLYk5UQVZ5Q010RFJrM0RnQTNSWmFFem8xc2ZoMmZGTkh6dlJCVjRSVHhSaUtEV2wySm0wM0xRYzd2c1J1VGtIZ01TNVRZUDFPaGNJ?oc=5",
+      "image": "",
+      "description": "GST Adjudication Order Quashed for Breach of Natural Justice &nbsp;&nbsp; CAclubindia",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
       "priority": "General"
     },
     {
@@ -7120,35 +7148,6 @@
         "High Courts"
       ],
       "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "5196a5c5ac3f42111fb7",
-      "title": "Delay In Forwarding FIR To Magistrate Not Fatal Unless Accompanied By Circumstances Suggesting Fabrication J&K&L High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-22T09:40:26+00:00",
-      "url": "https://www.livelaw.in/high-court/jammu-kashmir/delay-in-forwarding-fir-to-magistrate-not-fatal-unless-accompanied-by-circumstances-suggesting-fabrication-or-ante-timing-jkl-high-court-563640",
-      "image": "https://www.livelaw.in/h-upload/2026/12/18/718277-justice-sanjeev-kumar.webp",
-      "description": "",
-      "categories": [
-        "Criminal Law",
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "c3bb97041f3fb2632aea",
-      "title": "Ambiguity In Uniformity Paradox Of Legal Certainty Under Rajasthan Uniform Civil Code Bill",
-      "source": "LiveLaw",
-      "published": "2026-12-22T09:30:54+00:00",
-      "url": "https://www.livelaw.in/articles/ambiguity-uniformity-paradox-legal-certainty-rajasthan-uniform-civil-code-bill-563577",
-      "image": "https://www.livelaw.in/h-upload/2026/06/24/681959-rajasthan-uniform-civil-codel.webp",
-      "description": "",
-      "categories": [
-        "General Legal News"
-      ],
-      "importance_score": 20,
       "priority": "General"
     }
   ]
