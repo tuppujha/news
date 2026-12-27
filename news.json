@@ -1,14 +1,28 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-27T18:55:22.777548+00:00",
+  "last_updated": "2026-12-27T22:56:14.867275+00:00",
   "article_count": 500,
   "sources_checked": 3,
   "articles": [
     {
+      "id": "8c32bdc0ec8b518a323c",
+      "title": "GST: Retrospective cancellation of registration not proposed in the show cause notice quashed - P&H HC - CAclubindia",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-27T21:38:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS2FiTzRXUjBuWUJvY0VJY2d2MmNKVnl6WHBhTHNlYi0tQk5YMlBwSEQ3bWdjMnNxb2UzWmtHaHJuckliQlN1WENtN01lVEYzMnVhZDZfSnFXYm9JSXdfVlBiNDlNeHRVMGI5emN6RWZMSzZZZGRZS2o5TmhrSEdHNktrLWxhc2hUaGUxay1CRFpsdzRZMjk2Nl93OFJNTER3dV9SYVBocmdUakJQUmZrc1ZOOGYyV0JBaHRIcXZkcHpTdnVQV2dVdk1ka0Nvdjl2N3JpU1VBSkd6V2FFSFZTMg?oc=5",
+      "image": "",
+      "description": "GST: Retrospective cancellation of registration not proposed in the show cause notice quashed - P&amp;H HC &nbsp;&nbsp; CAclubindia",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
       "id": "f49bf72b75e8ff7aa72a",
       "title": "BREAKING-Punjab & Haryana High Court Quashes Order Allowing Jailed MP Amritpal Singh's Parole To Attend Parliament",
       "source": "LiveLaw",
-      "published": "2026-12-27T18:22:16+00:00",
+      "published": "2026-12-27T18:59:21+00:00",
       "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-quashes-order-allowing-jailed-mp-amritpal-singh-to-attend-parliament-564180",
       "image": "https://www.livelaw.in/h-upload/2026/12/27/719555-img0939.webp",
       "description": "",
@@ -7137,21 +7151,6 @@
         "General Legal News"
       ],
       "importance_score": 20,
-      "priority": "General"
-    },
-    {
-      "id": "82fa994eb227061dde93",
-      "title": "Awards Like Padma Bhushan Don't Confer Immunity From Prosecution: Gujarat High Court Refuses To Discharge Surgeon In Culpable Homicide Case",
-      "source": "LiveLaw",
-      "published": "2026-12-23T03:46:14+00:00",
-      "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-upholds-s304-ipc-charge-against-surgeon-padma-bhushan-563748",
-      "image": "https://www.livelaw.in/h-upload/2019/08/01/362767-surgery-operation-hospital-surgical-team-doctor-3.jpg",
-      "description": "",
-      "categories": [
-        "Criminal Law",
-        "High Courts"
-      ],
-      "importance_score": 32,
       "priority": "General"
     }
   ]
