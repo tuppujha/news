@@ -1,9 +1,37 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-30T17:43:33.075865+00:00",
+  "last_updated": "2026-12-30T23:42:42.486007+00:00",
   "article_count": 500,
   "sources_checked": 3,
   "articles": [
+    {
+      "id": "3fd561ae4ff075174ecc",
+      "title": "Centre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation Commission",
+      "source": "LiveLaw",
+      "published": "2026-12-30T19:27:22+00:00",
+      "url": "https://www.livelaw.in/top-stories/centre-appoints-ex-sc-judge-satish-chandra-sharma-as-chairperson-of-delimitation-commission-564443",
+      "image": "https://www.livelaw.in/h-upload/2026/01/16/647220-justice-satish-chandra-sharma-and-sc.webp",
+      "description": "",
+      "categories": [
+        "General Legal News"
+      ],
+      "importance_score": 20,
+      "priority": "General"
+    },
+    {
+      "id": "508f7a8decab185237e8",
+      "title": "Filing Second Habeas Corpus Plea On Grounds Available During First Petition An Abuse Of Process: Allahabad High Court Imposes ₹20K Costs",
+      "source": "LiveLaw",
+      "published": "2026-12-30T17:55:50+00:00",
+      "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-second-habeas-corpus-plea-abuse-process-rs20k-costs-564442",
+      "image": "https://www.livelaw.in/h-upload/2026/10/07/704899-justice-atul-sreedharan-justice-achal-sachdev.webp",
+      "description": "The Court said a second plea may be entertained in rare cases involving changed circumstances or a fresh detention order.",
+      "categories": [
+        "High Courts"
+      ],
+      "importance_score": 32,
+      "priority": "General"
+    },
     {
       "id": "ae3697438f632f0c5ef4",
       "title": "Allahabad High Court Asks Its Administrative Side To Examine Plea For Introducing Caveat Mechanism In Criminal Cases",
@@ -490,6 +518,21 @@
       "priority": "General"
     },
     {
+      "id": "e8f09e355c4ea31a4bcc",
+      "title": "Calcutta High Court Quashes Customs Order Denying Provisional Release of Areca Nuts, Directs Fresh Hearing U/S 110A - Juris Hour",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-30T07:48:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmpybm0xLVlDYjZZOWRnYmc2R0k3ZjdVREQ2dWJzampLeVpVM0xOakJEZXNMeDlvQ280ZE5leVNFYXNlSk0wNk1TRlZiZFFUTmJ3RG5XZmVDeUNnaFYtTk5POGZGV3ZDRU1BbEotaThJWjlFTFpKMGZxVFNDYWVHbS1ZdGRWTTJCQm5Bck5nZldGWWVKVTFFdg?oc=5",
+      "image": "",
+      "description": "Calcutta High Court Quashes Customs Order Denying Provisional Release of Areca Nuts, Directs Fresh Hearing U/S 110A &nbsp;&nbsp; Juris Hour",
+      "categories": [
+        "GST",
+        "High Courts"
+      ],
+      "importance_score": 42,
+      "priority": "General"
+    },
+    {
       "id": "fb91ef277e91c3ea7c5a",
       "title": "Delhi High Court Grants Bail To Advocate Accused Of Creating Ruckus In Supreme Court, Making Allegations Against CJI Surya Kant",
       "source": "LiveLaw",
@@ -676,6 +719,20 @@
         "High Courts"
       ],
       "importance_score": 32,
+      "priority": "General"
+    },
+    {
+      "id": "9372be0a2b618b85b093",
+      "title": "LIC gets Rs 506 cr GST demand notice - cfo.economictimes.indiatimes.com",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-30T05:50:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFZmNUZNdHlpWmRqMWtUOGJVTXRQblREbFMtYk1YMkhPUmQxZ1RnZnpiSFBaY0F5Z25veVZwN0pQV1l5Y01fRGczZ3E1ZVNsbmZnazBvTDhkUndhZ3FqV2MwSGpJS3cyd2w2ckg3dGY3TFZ6WVZzRVFBeVJlMXdhZlpzckVSTk8zNzgyeTBtWnctZGxqWHNzakdCNkNoVzVtcXhURTF2cFhUcjlBY0NnX3ZvMNIBuAFBVV95cUxNTWZtNnRIYVB1b2JDNWRXZlVRNkVlR0M2eE9wWWJVR3JJRTJ3N0dqQkpzVllJc2V5Y3BfUVNvcjdsQW9JN3ZKRXhOZTRHWVptRWtOUzdoZ0U1a1AwSndqYzdVRFM5QktkWVpWVm1hbGd6U285X3dDSFM2ZW4yYWlLa01NLW5QaHhOQnVtR0xiQXk4eHJhOWNEYzFlNmxrUUZnbGZoVEJTRXdoLUxoM1dRam5sdzFPNFBE?oc=5",
+      "image": "",
+      "description": "LIC gets Rs 506 cr GST demand notice &nbsp;&nbsp; cfo.economictimes.indiatimes.com",
+      "categories": [
+        "GST"
+      ],
+      "importance_score": 30,
       "priority": "General"
     },
     {
@@ -2800,6 +2857,21 @@
       "description": "Parliament approves 3 GST amendment bills &nbsp;&nbsp; The New Indian Express",
       "categories": [
         "GST"
+      ],
+      "importance_score": 30,
+      "priority": "General"
+    },
+    {
+      "id": "6eeacebe807696a5098d",
+      "title": "CBI Arrests Income Tax and GST Officials; CA and Tax Inspector Get 3-Year Jail Term - TaxGuru",
+      "source": "GST Legal & Regulatory News (Google News RSS)",
+      "published": "2026-12-28T14:01:03+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRVFBRXpyWm9QZEtPUGJnSm1tamZWQllNVzlOZXVPWEFxS1V0YjZCaFI5dndoSDdxUmxxWmZqbG9GZzU1T3hTbHNqTHdXcVlUcm1ldGFOZmp1UlVlbHNpWnhVMWRRQlhGZXRNbUNNMlJJS3BjWnNPdjBTNDhPMEdEWFhlczQxX0tOMjg4TVVlZjhITGRDUEVuV1JrY3QtWTI4bS1VUk1RZEJJdDZIV3VveDVSNDZwcDg?oc=5",
+      "image": "",
+      "description": "CBI Arrests Income Tax and GST Officials; CA and Tax Inspector Get 3-Year Jail Term &nbsp;&nbsp; TaxGuru",
+      "categories": [
+        "GST",
+        "Income Tax"
       ],
       "importance_score": 30,
       "priority": "General"
@@ -7074,78 +7146,6 @@
         "Criminal Law"
       ],
       "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "d6a923dd85329719859e",
-      "title": "Prolonged Custody Unjustified in Documentary Evidence-Based GST Fraud Case: Punjab and Haryana HC - TaxGuru",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-25T04:40:11+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSGFVWHhuaHdfbkxlLVg5aldISHoxUlJ6a0FYMUI4WFRnQUtKUDhiekRxZ05MNTVoTmtKSVliZkd0ZTNSbG1EQVJWU3NscVlQZS1WQ2NTZGE4UXhLdV82Nkg5Q3VhT05ZeGJnQnk4N3ZJSk55YXBJVFhIcjByaEZjZ3BIZ0tVNWtNZDlUSEpZb3JoekxudnVHSUs3WW51TFZQWk5nZFlIOWp4amFjOWdYc25BRFNhOE96MUc1XzZMRkdpaW9zdmRIaWduVlY2RHVx?oc=5",
-      "image": "",
-      "description": "Prolonged Custody Unjustified in Documentary Evidence-Based GST Fraud Case: Punjab and Haryana HC &nbsp;&nbsp; TaxGuru",
-      "categories": [
-        "GST",
-        "Family Law"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "1fa5ec1262933db4a858",
-      "title": "Supreme Court Dismisses SLP Against Kerala HC GST Investigation Ruling - TaxGuru",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-25T04:39:34+00:00",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUEZfdlowMFhMT29OMEtiMzdFUTBPbnE2bjc4MlJXejFhY2p1b2pUcHlxeG9mbDVtY3ZPanhXWTlGM1FCMjlLVWpBbHdLSmxlUzJ2XzRhLTJYZGFiazJPcVpfR1JRNnVIcnl1MWpEaVpqNEdQRjdFWEJGM1FRTm05aFpaY0Roa1NmMGN6ZmZvRGN5Y3pEdzVHZW5KVDA0NHRuaFhXenZ2TC0zMFpsa3lPcEI0S1NwUFE?oc=5",
-      "image": "",
-      "description": "Supreme Court Dismisses SLP Against Kerala HC GST Investigation Ruling &nbsp;&nbsp; TaxGuru",
-      "categories": [
-        "GST",
-        "Supreme Court"
-      ],
-      "importance_score": 55,
-      "priority": "Relevant"
-    },
-    {
-      "id": "713eff7e7393a443f48c",
-      "title": "Lok Sabha Passes 3 GST Bills, Removes Taxpayer Arrest Powers - Sarkaritel.com",
-      "source": "GST Legal & Regulatory News (Google News RSS)",
-      "published": "2026-12-25T04:35:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56clp2VGo4WnNVcjFadUJod1JpTHVTcWtJdjMwY1kwdHJiOEpZcnZwMVhFdHpmN3RXeXF6cmtkTmFrbVhCeE1aU0ttU25wcXFlcWRjYWlHMjlUaDlKbmR6NXZvcnVycU55aVJDbTJxQXc0N0hzckhnbWdn?oc=5",
-      "image": "",
-      "description": "Lok Sabha Passes 3 GST Bills, Removes Taxpayer Arrest Powers &nbsp;&nbsp; Sarkaritel.com",
-      "categories": [
-        "GST"
-      ],
-      "importance_score": 30,
-      "priority": "General"
-    },
-    {
-      "id": "fe72ee31b165075c52c8",
-      "title": "Section 24 CPC | Plea Seeking Transfer Of Proceedings Between Permanent Lok Adalats Not Maintainable: Allahabad High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-25T04:31:33+00:00",
-      "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-permanent-lok-adalat-court-subordinate-high-court-564009",
-      "image": "https://www.livelaw.in/h-upload/2026/07/29/690082-dr-justice-yogendra-kumar-srivastava-allahabad-hc.webp",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
-      "priority": "General"
-    },
-    {
-      "id": "50c44d86b8f2f9a6938a",
-      "title": "S. 24 CPC | Subsequent Personal Inconvenience Alone Doesn't Warrant Transfer Of Case From Forum Chosen By Litigant: Allahabad High Court",
-      "source": "LiveLaw",
-      "published": "2026-12-25T04:31:11+00:00",
-      "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-subsequent-personal-inconvenience-litigant-chose-forum-warrant-transfer-564001",
-      "image": "https://www.livelaw.in/h-upload/2021/09/24/401280-justice-yogendra-kumar-srivastava-allahabad-hc.jpg",
-      "description": "",
-      "categories": [
-        "High Courts"
-      ],
-      "importance_score": 32,
       "priority": "General"
     }
   ]
